@@ -4,9 +4,11 @@
  * Service et FAQPage. Même contrainte que shared/seo.ts : agnostique de
  * l'environnement.
  *
- * Véracité : toute donnée chiffrée dérive du catalogue (server/seed.ts). Les
- * configurations hors catalogue sont présentées comme indisponibles ou à étudier,
- * sans prétendre qu'une consultation fournisseur a déjà eu lieu.
+ * Véracité : aucun prix, délai, SLA ni lieu d'hébergement chiffré ici. Le catalogue
+ * de server/seed.ts est fictif (démonstration) : ces données n'existent que sur les
+ * offres publiées. Les configurations hors catalogue sont présentées comme
+ * indisponibles ou à étudier, sans prétendre qu'une consultation fournisseur a déjà
+ * eu lieu.
  */
 // Helper local (dupliqué de shared/seo.ts) pour garder ce module sans import :
 // seo.ts importe seo-content.ts, l'inverse créerait un cycle.
@@ -29,17 +31,17 @@ export const GAAS_FAQ: FaqItem[] = [
   {
     question: "Combien coûte la location d'un GPU H100 ?",
     answer:
-      "Sur notre catalogue, l'équivalent horaire dérivé des prix mensuels se situe entre 2,9 et 3,8 €/GPU/h environ pour un H100 80 Go (base 730 h/mois, hors frais d'installation). Ce sont des ordres de grandeur selon configuration et engagement, pas des prix garantis.",
+      "Le prix dépend de la taille du cluster, de la durée d'engagement, du SLA et de la localisation. Chaque offre publiée affiche sa mensualité et ses éventuels frais d'installation. Pour comparer, divisez la mensualité par le nombre de GPU, puis par 730 heures : vous obtenez un équivalent en €/GPU/h.",
   },
   {
     question: "Quels sont les délais pour obtenir des GPU ?",
     answer:
-      "De 24 h à 7 jours selon la configuration du catalogue : dès 24 h sur certains clusters H100, 48 h à 72 h sur plusieurs configurations et 6 à 7 jours pour les pods A100. Le délai applicable est celui affiché sur l'option choisie.",
+      "Ils dépendent du fournisseur et de la configuration. Chaque offre publiée affiche un délai indicatif de mise en service. Le délai applicable est celui affiché sur l'option choisie.",
   },
   {
     question: "Peut-on héberger ses GPU en France ?",
     answer:
-      "Une configuration de notre catalogue est hébergée à Paris et les localisations affichées sont situées dans l'UE. Pour une exigence 100 % France hors catalogue, contactez-nous : disponibilité et conditions restent à confirmer.",
+      "Les localisations affichées au catalogue sont situées dans l'UE, et chaque offre précise la sienne. Pour une exigence 100 % France, contactez-nous : disponibilité et conditions restent à confirmer.",
   },
   {
     question: "Vaut-il mieux louer ou acheter ses GPU ?",
@@ -49,7 +51,7 @@ export const GAAS_FAQ: FaqItem[] = [
   {
     question: "Quelle gamme GPU choisir pour l'inférence LLM ?",
     answer:
-      "Le NVIDIA L40S 48 Go est conçu pour l'inférence en production. Les H200 ne figurent pas au catalogue standard et nécessitent une étude de disponibilité. Pour le prototypage, la RTX 4090 24 Go reste l'option la plus économique du catalogue.",
+      "Le NVIDIA L40S 48 Go est conçu pour l'inférence en production. Les H200 ne figurent pas au catalogue standard et nécessitent une étude de disponibilité. Pour le prototypage à budget contraint, la RTX 4090 24 Go permet d'itérer avant le passage à l'échelle.",
   },
   {
     question: "DatacenterMarket est-il un fournisseur de cloud ?",
@@ -78,17 +80,17 @@ export const GAAS_FAQ_EN: FaqItem[] = [
   {
     question: "How much does it cost to rent an H100 GPU?",
     answer:
-      "On our catalogue, the hourly equivalent derived from monthly prices is roughly €2.9–3.8 per H100 80 GB per hour (based on 730 h/month, excluding setup fees). These are orders of magnitude by configuration and commitment, not guaranteed prices.",
+      "The price depends on cluster size, commitment length, SLA and location. Each published offer shows its monthly price and any setup fees. To compare offers, divide the monthly price by the number of GPUs, then by 730 hours: the result is an equivalent in €/GPU/h.",
   },
   {
     question: "How fast can I get GPUs?",
     answer:
-      "From 24 hours to 7 days depending on the catalogue configuration: as fast as 24 h on some H100 clusters, 48–72 h on several configurations, and 6–7 days for A100 pods. The applicable estimate is shown on each option.",
+      "It depends on the provider and the configuration. Each published offer shows an indicative provisioning lead time. The applicable estimate is the one shown on the option you choose.",
   },
   {
     question: "Can I host GPUs in the EU under GDPR?",
     answer:
-      "The locations displayed in our catalogue are in the EU, including a configuration in Paris. For a 100% France requirement outside the catalogue, contact us; availability and terms remain to be confirmed.",
+      "The locations displayed in our catalogue are in the EU, and each offer states its own. For a 100% France requirement, contact us; availability and terms remain to be confirmed.",
   },
   {
     question: "Is it better to rent or buy GPUs?",
@@ -98,7 +100,7 @@ export const GAAS_FAQ_EN: FaqItem[] = [
   {
     question: "Which GPU range should I choose for LLM inference?",
     answer:
-      "The NVIDIA L40S 48 GB is designed for production inference. H200 configurations are not in the standard catalogue and require an availability review. For prototyping, the RTX 4090 24 GB remains the catalogue's most economical option.",
+      "The NVIDIA L40S 48 GB is designed for production inference. H200 configurations are not in the standard catalogue and require an availability review. For prototyping on a constrained budget, the RTX 4090 24 GB lets you iterate before scaling up.",
   },
   {
     question: "Is DatacenterMarket a cloud provider?",

@@ -8,7 +8,8 @@ import SiteHeader from "@/components/marketing/SiteHeaderEn";
  * SEO satellite page "GPU rental" (/en/gpu-as-a-service/gpu-rental/).
  * Targets classic rental queries ("GPU rental", "rent GPUs", "dedicated GPU
  * capacity") within the comparison positioning — see docs/SEO-ROADMAP.md.
- * Mirror of LocationGpu.tsx (FR). Facts derive from the catalogue (server/seed.ts).
+ * Mirror of LocationGpu.tsx (FR). Accuracy: no figure taken from server/seed.ts, which
+ * is fictitious demo data.
  */
 export default function GpuRentalEn() {
   return (
@@ -57,15 +58,14 @@ export default function GpuRentalEn() {
           <section className="space-y-4">
             <h2 className="text-3xl font-bold">What is classic GPU capacity rental?</h2>
             <p className="text-muted-foreground leading-relaxed">
-              It is dedicated GPU infrastructure — bare-metal servers or reserved clusters of 4 to
-              16 GPUs — hosted in a datacenter and subscribed monthly. You share neither the cards,
-              nor the memory bandwidth, nor the interconnect: the configuration is provisioned for
-              your exclusive use, under a contractual SLA.
+              It is dedicated GPU infrastructure — bare-metal servers or reserved clusters — hosted
+              in a datacenter and subscribed monthly. You share neither the cards, nor the memory
+              bandwidth, nor the interconnect: the configuration is provisioned for your exclusive
+              use, under a contractual SLA.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              On our catalogue, these configurations range from an RTX 4090 server for R&amp;D to a
-              16× H100 InfiniBand cluster for distributed training, with provisioning lead times of
-              24 hours to 7 days depending on the offer.
+              Depending on the need, the configuration ranges from a single server for R&amp;D to an
+              InfiniBand-connected cluster for distributed training.
             </p>
           </section>
 
@@ -125,19 +125,19 @@ export default function GpuRentalEn() {
             <ul className="list-disc pl-6 space-y-2 text-muted-foreground leading-relaxed">
               <li>
                 <strong className="text-foreground">The full monthly price</strong> — including
-                amortised setup fees, network and storage (see our{" "}
+                amortised setup fees, network and storage (see how to{" "}
                 <Link href="/en/gpu-as-a-service/gpu-rental-pricing/" className="text-accent hover:underline">
-                  GPU prices compared in €/GPU/h
+                  compare GPU prices in €/GPU/h
                 </Link>
                 ).
               </li>
               <li>
-                <strong className="text-foreground">The mobilisation lead time</strong> — 24 hours
-                to 7 days on our catalogue.
+                <strong className="text-foreground">The mobilisation lead time</strong> — from
+                order to go-live.
               </li>
               <li>
-                <strong className="text-foreground">The SLA</strong> — 99.0% to 99.99% depending on
-                the offer, with or without contractual penalties.
+                <strong className="text-foreground">The SLA</strong> — the availability level
+                promised, with or without contractual penalties.
               </li>
               <li>
                 <strong className="text-foreground">The location</strong> — hosting country and

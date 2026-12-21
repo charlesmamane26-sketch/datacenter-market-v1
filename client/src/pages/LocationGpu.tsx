@@ -9,7 +9,7 @@ import SiteHeader from "@/components/marketing/SiteHeader";
  * Cible les requêtes « location GPU », « louer des GPU », « location capacité
  * GPU » (la voie classique : capacité dédiée à l'engagement mensuel), dans le
  * cadre du positionnement comparateur — voir docs/SEO-ROADMAP.md.
- * Véracité : chiffres dérivés du catalogue (server/seed.ts).
+ * Véracité : aucun chiffre tiré de server/seed.ts, catalogue de démonstration fictif.
  */
 export default function LocationGpu() {
   return (
@@ -62,14 +62,13 @@ export default function LocationGpu() {
             </h2>
             <p className="text-muted-foreground leading-relaxed">
               C'est la mise à disposition d'une infrastructure GPU dédiée — serveurs bare metal ou
-              clusters réservés de 4 à 16 GPU — hébergée en datacenter et souscrite au mois. Vous
-              ne partagez ni les cartes, ni la bande passante mémoire, ni l'interconnexion : la
-              configuration est provisionnée pour votre usage exclusif, avec un SLA contractuel.
+              clusters réservés — hébergée en datacenter et souscrite au mois. Vous ne partagez ni
+              les cartes, ni la bande passante mémoire, ni l'interconnexion : la configuration est
+              provisionnée pour votre usage exclusif, avec un SLA contractuel.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Sur notre catalogue, ces configurations vont du serveur RTX 4090 pour la R&D au
-              cluster 16× H100 InfiniBand pour l'entraînement distribué, avec des délais de mise à
-              disposition de 24 h à 7 jours selon l'offre.
+              Selon le besoin, la configuration va du serveur unique pour la R&D au cluster
+              interconnecté en InfiniBand pour l'entraînement distribué.
             </p>
           </section>
 
@@ -133,19 +132,19 @@ export default function LocationGpu() {
             <ul className="list-disc pl-6 space-y-2 text-muted-foreground leading-relaxed">
               <li>
                 <strong className="text-foreground">Le prix mensuel complet</strong> — y compris
-                frais d'installation amortis, réseau et stockage (voir nos{" "}
+                frais d'installation amortis, réseau et stockage (voir comment{" "}
                 <Link href="/gpu-as-a-service/prix-location-gpu/" className="text-accent hover:underline">
-                  prix GPU comparés en €/GPU/h
+                  comparer les prix GPU en €/GPU/h
                 </Link>
                 ).
               </li>
               <li>
-                <strong className="text-foreground">Le délai de mobilisation</strong> — de 24 h à
-                7 jours sur notre catalogue.
+                <strong className="text-foreground">Le délai de mobilisation</strong> — de la
+                commande à la mise en service.
               </li>
               <li>
-                <strong className="text-foreground">Le SLA</strong> — 99,0 % à 99,99 % selon les
-                offres, avec des pénalités contractuelles ou non.
+                <strong className="text-foreground">Le SLA</strong> — le taux de disponibilité
+                promis, avec des pénalités contractuelles ou non.
               </li>
               <li>
                 <strong className="text-foreground">La localisation</strong> — pays d'hébergement

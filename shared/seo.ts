@@ -118,7 +118,7 @@ export const SEO_ROUTES: RouteSeo[] = [
     canonicalPath: "/gpu-as-a-service/",
     title: "GPU as a Service : comparer les offres du marché",
     description:
-      "Le comparateur GPU as a Service : configurations H100, A100, L40S et RTX 4090 du catalogue, avec prix, SLA, localisation et délai indicatif.",
+      "Le comparateur GPU as a Service : configurations H100, A100, L40S et RTX 4090 comparées par prix, SLA, localisation et délai indicatif.",
     indexable: true,
     lang: "fr",
     hreflang: PILLAR_HREFLANG,
@@ -133,7 +133,7 @@ export const SEO_ROUTES: RouteSeo[] = [
     canonicalPath: "/en/gpu-as-a-service/",
     title: "GPU as a Service: compare offers across the market",
     description:
-      "Compare H100, A100, L40S and RTX 4090 catalogue configurations by price, SLA, European location and indicative lead time.",
+      "Compare H100, A100, L40S and RTX 4090 configurations by price, SLA, European location and indicative lead time.",
     indexable: true,
     lang: "en",
     hreflang: PILLAR_HREFLANG,
@@ -146,9 +146,9 @@ export const SEO_ROUTES: RouteSeo[] = [
   {
     pattern: "/gpu-as-a-service/prix-location-gpu",
     canonicalPath: "/gpu-as-a-service/prix-location-gpu/",
-    title: "Prix GPU comparés : H100, A100, L40S en €/GPU/h",
+    title: "Prix GPU comparés en €/GPU/h : méthode et facteurs",
     description:
-      "Prix indicatifs du catalogue GPU : H100 ≈ 2,9–3,8 €/GPU/h, A100, L40S et RTX 4090, avec les principaux facteurs de variation.",
+      "Comparer le prix de location d'un GPU (H100, A100, L40S, RTX 4090) : conversion en €/GPU/h, frais d'installation et facteurs de variation.",
     indexable: true,
     lang: "fr",
     hreflang: PRICING_HREFLANG,
@@ -161,9 +161,9 @@ export const SEO_ROUTES: RouteSeo[] = [
   {
     pattern: "/en/gpu-as-a-service/gpu-rental-pricing",
     canonicalPath: "/en/gpu-as-a-service/gpu-rental-pricing/",
-    title: "GPU prices compared: H100, A100, L40S in €/GPU/h",
+    title: "GPU prices compared in €/GPU/h: method and drivers",
     description:
-      "Indicative catalogue GPU rental prices: H100 ≈ €2.9–3.8/GPU/h, plus A100, L40S and RTX 4090, with the main cost drivers.",
+      "How to compare GPU rental prices (H100, A100, L40S, RTX 4090): conversion to €/GPU/h, setup fees and the main cost drivers.",
     indexable: true,
     lang: "en",
     hreflang: PRICING_HREFLANG,
@@ -236,7 +236,7 @@ export const SEO_ROUTES: RouteSeo[] = [
     canonicalPath: "/gpu-as-a-service/gpu-souverain-france/",
     title: "GPU souverain : comparer les offres UE et France",
     description:
-      "Comparez les localisations UE du catalogue GPU, dont Paris, et identifiez les exigences à confirmer pour un hébergement 100 % France.",
+      "Comparez les localisations UE du catalogue GPU et identifiez les exigences à confirmer pour un hébergement 100 % France.",
     indexable: true,
     lang: "fr",
     hreflang: SOVEREIGN_HREFLANG,
@@ -251,7 +251,7 @@ export const SEO_ROUTES: RouteSeo[] = [
     canonicalPath: "/en/gpu-as-a-service/sovereign-gpu-europe/",
     title: "Sovereign GPU: compare EU-hosted offers",
     description:
-      "Compare EU catalogue locations, including Paris, and identify the requirements that still need confirmation for 100% France hosting.",
+      "Compare EU catalogue locations and identify the requirements that still need confirmation for 100% France hosting.",
     indexable: true,
     lang: "en",
     hreflang: SOVEREIGN_HREFLANG,

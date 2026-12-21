@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 
 /**
  * Shared "place de marché" primitives (design handoff 7a/7b): chrome bar,
- * journey stepper, market-open chip, quote ticker, status pills, meter bars.
+ * journey stepper, market-open chip, status pills, meter bars.
  * All data text is JetBrains Mono; lime (--accent) is the only saturated color.
  */
 
@@ -167,55 +167,6 @@ export function MarketChrome({
         <MarketBrand size={logoSize} href="/" onClick={onBrandClick} />
         {center}
         {right}
-      </div>
-    </div>
-  );
-}
-
-export interface TickerQuote {
-  site: string;
-  config: string;
-  price: string;
-  /** e.g. { text: "▼ −4,2 %", tone: "accent" | "cyan" | "down" } or "· 24 h" plain suffix */
-  delta?: { text: string; tone: "accent" | "cyan" | "down" };
-  suffix?: string;
-}
-
-const DEFAULT_QUOTES: TickerQuote[] = [
-  { site: "FRA", config: "H100 ×8", price: "18 400 €/mois", delta: { text: "▼ −4,2 %", tone: "accent" } },
-  { site: "PAR", config: "H100 ×8", price: "22 000 €/mois", suffix: "· 24 h" },
-  { site: "AMS", config: "H100 ×16", price: "34 000 €/mois", delta: { text: "▼ −2,1 %", tone: "cyan" } },
-  { site: "WAW", config: "A100 ×8", price: "9 600 €/mois" },
-  { site: "MAD", config: "A100 ×4", price: "5 200 €/mois", delta: { text: "▲ +1,8 %", tone: "down" } },
-  { site: "DUB", config: "L40S ×8", price: "8 800 €/mois" },
-  { site: "STO", config: "RTX 4090 ×8", price: "7 200 €/mois", suffix: "· 48 h" },
-];
-
-function TickerRun({ quotes }: { quotes: TickerQuote[] }) {
-  const toneClass = { accent: "text-accent", cyan: "text-chart-2", down: "text-destructive" };
-  return (
-    <div className="flex items-center whitespace-nowrap py-[11px] font-mono text-[12.5px] tracking-[.03em]">
-      {quotes.map((q, i) => (
-        <span key={i} className="flex items-center">
-          <span className="px-4 text-muted-foreground">
-            {q.site} · {q.config} — <span className="text-foreground">{q.price}</span>
-            {q.delta && <span className={cn("ml-1", toneClass[q.delta.tone])}>{q.delta.text}</span>}
-            {q.suffix && <span> {q.suffix}</span>}
-          </span>
-          <span className="text-accent/50">◆</span>
-        </span>
-      ))}
-    </div>
-  );
-}
-
-/** Quote ticker band: darker sunken surface, content duplicated for a seamless loop. */
-export function MarketTicker({ quotes = DEFAULT_QUOTES }: { quotes?: TickerQuote[] }) {
-  return (
-    <div className="overflow-hidden border-y border-border/60 bg-surface-sunken">
-      <div className="flex w-max animate-ticker">
-        <TickerRun quotes={quotes} />
-        <TickerRun quotes={quotes} />
       </div>
     </div>
   );

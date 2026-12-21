@@ -6,8 +6,8 @@ import SiteHeader from "@/components/marketing/SiteHeaderEn";
 
 /**
  * SEO satellite page « Sovereign GPU in Europe / France » (/en/gpu-as-a-service/sovereign-gpu-europe).
- * Accuracy: a single Paris-hosted configuration in the catalogue (server/seed.ts,
- * "H100 Rapid Deploy", 8× H100, 24 h, 99.99% SLA); no certification is claimed.
+ * Accuracy: no configuration, city or price taken from server/seed.ts, which is
+ * fictitious demo data; no certification is claimed.
  * [TO VALIDATE]: availability and terms of a 100% France hosting option via the market call.
  */
 export default function SovereignGpuEn() {
@@ -60,7 +60,7 @@ export default function SovereignGpuEn() {
               DatacenterMarket is a GPU capacity marketplace operated by Anavim Advisory. We neither
               own nor run servers: we put European infrastructure providers into competition to find
               the configuration that meets your sovereignty constraints. Every offer in our
-              catalogue is hosted in the European Union, including a configuration in Paris.
+              catalogue is hosted in the European Union.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               This page details what EU or France data residency actually guarantees and the
@@ -133,22 +133,17 @@ export default function SovereignGpuEn() {
             </p>
             <h3 className="text-xl font-semibold">A catalogue hosted in the European Union</h3>
             <p className="text-muted-foreground leading-relaxed">
-              Every configuration in our current catalogue is located in the EU: Frankfurt, Paris,
-              Amsterdam, Warsaw, Madrid, Dublin and Stockholm. These are dedicated (bare metal)
-              infrastructures, on a monthly subscription.
+              Every configuration in our catalogue is located in the EU. These are dedicated (bare
+              metal) infrastructures, on a monthly subscription.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              In Paris: a dedicated cluster of 8 NVIDIA H100 80 GB GPUs, made available within 24 h,
-              with a 99.99% SLA. Across the catalogue's full H100 range (Frankfurt, Paris, Amsterdam
-              — clusters of 8 to 16 GPUs, delivered in 24 h to 96 h, SLAs from 99.9% to 99.99%),
-              expect €2.9 to €3.8/GPU/h as an hourly equivalent derived from the monthly prices,
-              depending on configuration and commitment, excluding setup fees — never guaranteed
-              prices. The full breakdown is in our{" "}
+              Each published offer shows its location, monthly price, SLA and indicative
+              provisioning lead time. To compare configurations of different sizes, see our{" "}
               <Link
                 href="/en/gpu-as-a-service/gpu-rental-pricing"
                 className="text-accent hover:underline"
               >
-                GPU rental pricing table
+                GPU price comparison method
               </Link>
               .
             </p>
@@ -249,9 +244,9 @@ export default function SovereignGpuEn() {
                   Can I host my AI workloads in France only?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Our catalogue includes a configuration in Paris (a cluster of 8 NVIDIA H100 GPUs,
-                  provisioned within 24 h). For a broader 100% France need, we call on our partner
-                  providers through the market call; availability is confirmed case by case.
+                  Yes, if a published offer is located in France: each offer shows its location.
+                  Otherwise, we call on our partner providers through the market call; availability
+                  is confirmed case by case.
                 </p>
               </div>
               <div className="space-y-2">
@@ -259,9 +254,8 @@ export default function SovereignGpuEn() {
                   How much does a GPU cloud hosted in Europe cost?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  In our current catalogue, the hourly equivalents derived from the monthly prices
-                  range from around €1.2/GPU/h (RTX 4090) to €3.8/GPU/h (H100), excluding setup
-                  fees. These are observed orders of magnitude, not guaranteed prices.
+                  The price depends on the GPU range, the cluster size, the commitment and the SLA.
+                  Each published offer shows its monthly price and any setup fees.
                 </p>
               </div>
             </div>

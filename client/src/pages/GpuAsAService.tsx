@@ -7,7 +7,8 @@ import { GAAS_FAQ } from "@shared/seo-content";
 
 /**
  * Page pilier SEO « GPU as a Service » (/gpu-as-a-service/).
- * Véracité : chiffres dérivés du catalogue (server/seed.ts) ; H200/B200 hors
+ * Véracité : aucun prix, délai, SLA ni lieu tiré de server/seed.ts, catalogue de
+ * démonstration fictif ; ces données figurent sur les offres publiées. H200/B200 hors
  * catalogue → « à confirmer via l'appel au marché » ([À VALIDER] : disponibilité
  * et tarifs H200/B200 ; hébergement 100 % France).
  */
@@ -52,7 +53,7 @@ export default function GpuAsAService() {
               72 h par appel au marché.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Ce guide fait le point : définition, cas d'usage, gammes NVIDIA, tarifs indicatifs en
+              Ce guide fait le point : définition, cas d'usage, gammes NVIDIA, calcul du coût en
               €/GPU/h, achat ou location, délais et souveraineté des données.
             </p>
           </header>
@@ -95,8 +96,7 @@ export default function GpuAsAService() {
             <p className="text-muted-foreground leading-relaxed">
               L'entraînement de modèles — de fondation ou spécialisés — mobilise des clusters
               multi-GPU pendant des semaines, parfois des mois, et privilégie les GPU à forte
-              capacité mémoire. Sur notre catalogue, les clusters NVIDIA H100 de 8 à 16 GPU, à Francfort,
-              Paris ou Amsterdam, sont dimensionnés pour ce cas d'usage.
+              capacité mémoire. Les clusters NVIDIA H100 sont dimensionnés pour ce cas d'usage.
             </p>
             <h3 className="text-xl font-semibold">Fine-tuning et adaptation de modèles</h3>
             <p className="text-muted-foreground leading-relaxed">
@@ -119,17 +119,14 @@ export default function GpuAsAService() {
             <h2 className="text-3xl font-bold">Gammes GPU : H100, H200, B200, A100 et alternatives</h2>
             <p className="text-muted-foreground leading-relaxed">
               Les capacités mémoire citées sont les spécifications publiques des constructeurs. La
-              disponibilité mentionnée est celle de notre catalogue à date : elle est donnée à
-              titre indicatif et peut évoluer.
+              disponibilité de chaque gamme dépend des offres publiées au moment de votre demande.
             </p>
             <h3 className="text-xl font-semibold">
-              NVIDIA H100 80 Go : le haut de gamme entraînement de notre catalogue
+              NVIDIA H100 80 Go : l'entraînement et le fine-tuning intensif
             </h3>
             <p className="text-muted-foreground leading-relaxed">
               Avec 80 Go de mémoire, le H100 est la gamme que nous recommandons en priorité pour
-              l'entraînement et le fine-tuning intensif. Notre catalogue propose des clusters de 8
-              à 16 GPU à Francfort, Paris et Amsterdam, avec des SLA de 99,9 % à 99,99 % et des
-              délais de 24 h à 96 h.
+              l'entraînement et le fine-tuning intensif.
             </p>
             <h3 className="text-xl font-semibold">NVIDIA H200 : 141 Go de HBM3e</h3>
             <p className="text-muted-foreground leading-relaxed">
@@ -147,42 +144,34 @@ export default function GpuAsAService() {
             <h3 className="text-xl font-semibold">NVIDIA A100 80 Go : le rapport qualité/prix éprouvé</h3>
             <p className="text-muted-foreground leading-relaxed">
               L'A100 80 Go reste une valeur sûre pour le fine-tuning et l'entraînement de modèles
-              de taille intermédiaire. Notre catalogue le propose en pods de 4 à 8 GPU à Varsovie
-              et Madrid, avec un SLA de 99,5 %.
+              de taille intermédiaire.
             </p>
             <h3 className="text-xl font-semibold">
               L40S et RTX 4090 : inférence optimisée et R&D à budget maîtrisé
             </h3>
             <p className="text-muted-foreground leading-relaxed">
-              Le NVIDIA L40S 48 Go, en configuration 8 GPU à Dublin, cible l'inférence en
-              production. La RTX 4090 24 Go, en configuration 8 GPU à Stockholm, s'adresse à la R&D
-              et aux projets à budget contraint.
+              Le NVIDIA L40S 48 Go cible l'inférence en production. La RTX 4090 24 Go s'adresse à
+              la R&D et aux projets à budget contraint.
             </p>
           </section>
 
           <section className="space-y-4">
             <h2 className="text-3xl font-bold">
-              Tarifs indicatifs : combien coûte la location d'un GPU ?
+              Tarifs : combien coûte la location d'un GPU ?
             </h2>
             <p className="text-muted-foreground leading-relaxed">
-              Les repères ci-dessous sont des équivalents horaires dérivés des prix mensuels de
-              notre catalogue (base 730 h/mois, hors frais d'installation). Ce sont des ordres de
-              grandeur constatés, selon configuration et engagement — jamais des prix garantis.
+              Chaque offre publiée affiche sa mensualité. Pour comparer des configurations de
+              tailles différentes, divisez-la par le nombre de GPU, puis par 730 heures : vous
+              obtenez un équivalent en €/GPU/h, hors frais d'installation.
             </p>
-            <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
-              <li>NVIDIA H100 80 Go : ≈ 2,9 à 3,8 €/GPU/h</li>
-              <li>NVIDIA A100 80 Go : ≈ 1,6 à 1,8 €/GPU/h</li>
-              <li>NVIDIA L40S 48 Go : ≈ 1,5 €/GPU/h</li>
-              <li>NVIDIA RTX 4090 24 Go : ≈ 1,2 €/GPU/h</li>
-            </ul>
             <p className="text-muted-foreground leading-relaxed">
-              Le prix final varie selon la gamme et la génération du GPU, la taille du cluster, la
+              Le prix varie selon la gamme et la génération du GPU, la taille du cluster, la
               durée d'engagement, la localisation, le niveau de SLA, ainsi que le réseau et le
               stockage associés. D'éventuels frais d'installation peuvent s'appliquer en sus de la
               souscription mensuelle.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Pour le détail gamme par gamme et les facteurs de variation, consultez{" "}
+              Pour la méthode de comparaison et les facteurs de variation, consultez{" "}
               <Link
                 href="/gpu-as-a-service/prix-location-gpu/"
                 className="text-accent hover:underline"
@@ -215,10 +204,10 @@ export default function GpuAsAService() {
           </section>
 
           <section className="space-y-4">
-            <h2 className="text-3xl font-bold">Délais de mise à disposition : de 24 h à 7 jours</h2>
+            <h2 className="text-3xl font-bold">Délais de mise à disposition</h2>
             <p className="text-muted-foreground leading-relaxed">
-              Sur notre catalogue : dès 24 h pour certains clusters H100, 48 h pour les
-              configurations RTX 4090, 72 h pour le L40S, et 6 à 7 jours pour les pods A100.
+              Le délai dépend du fournisseur et de la configuration. Chaque offre publiée affiche
+              un délai indicatif de mise en service.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Notre promesse produit : une capacité mobilisée en 72 h par appel au marché sur les
@@ -230,14 +219,13 @@ export default function GpuAsAService() {
           <section className="space-y-4">
             <h2 className="text-3xl font-bold">Souveraineté et RGPD : où tournent vos GPU ?</h2>
             <p className="text-muted-foreground leading-relaxed">
-              Toutes les offres de notre catalogue sont hébergées dans l'Union européenne —
-              Francfort, Paris, Amsterdam, Varsovie, Madrid, Dublin, Stockholm — avec résidence des
-              données dans l'UE et conformité RGPD.
+              Toutes les offres de notre catalogue sont hébergées dans l'Union européenne, avec
+              résidence des données dans l'UE et conformité RGPD. La localisation est affichée sur
+              chaque offre.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Une configuration du catalogue est hébergée à Paris. Si votre projet exige un
-              hébergement 100 % France, nous pouvons le rechercher via l'appel au marché, selon la
-              disponibilité des fournisseurs partenaires.
+              Si votre projet exige un hébergement 100 % France, nous pouvons le rechercher via
+              l'appel au marché, selon la disponibilité des fournisseurs partenaires.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Les certifications (SecNumCloud, HDS, ISO 27001…) relèvent de chaque fournisseur :

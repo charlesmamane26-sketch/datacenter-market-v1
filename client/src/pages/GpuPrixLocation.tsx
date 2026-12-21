@@ -6,9 +6,10 @@ import SiteHeader from "@/components/marketing/SiteHeader";
 
 /**
  * Page satellite SEO « Prix de location GPU » (/gpu-as-a-service/prix-location-gpu/).
- * Véracité : équivalents €/GPU/h dérivés des prix mensuels du catalogue
- * (server/seed.ts, base 730 h/mois, hors installation). H200/B200 hors
- * catalogue → « à confirmer » ([À VALIDER] : disponibilité et tarifs H200/B200).
+ * Véracité : méthode de comparaison, sans aucun tarif. server/seed.ts est un
+ * catalogue de démonstration, fictif : ne jamais en tirer un prix, un délai, un SLA
+ * ou un lieu. Une grille ne peut revenir ici qu'à partir d'offres réelles.
+ * H200/B200 hors catalogue → « à confirmer ».
  */
 export default function GpuPrixLocation() {
   return (
@@ -39,61 +40,41 @@ export default function GpuPrixLocation() {
         <article className="space-y-12">
           <header className="space-y-4">
             <h1 className="text-4xl md:text-5xl font-bold tracking-tight">
-              Prix GPU comparés sur le marché : grille indicative en €/GPU/h
+              Prix GPU comparés : convertir chaque offre en €/GPU/h
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
               Combien coûte la location d'un GPU pour vos projets d'IA ? Le coût d'un GPU cloud
               dédié varie fortement selon la génération de carte, la taille du cluster et la durée
-              d'engagement. Pour vous donner un point de repère, voici une grille indicative en
-              euros par GPU et par heure, dérivée des prix mensuels constatés sur notre catalogue.
+              d'engagement. Cette page explique comment ramener des offres hétérogènes à une même
+              unité, l'euro par GPU et par heure, et quels postes vérifier avant de trancher.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               DatacenterMarket est une place de marché de capacité GPU : nous ne possédons ni
               n'exploitons les infrastructures, nous mettons en concurrence des fournisseurs
-              européens (opérateurs de datacenters, clouds GPU) pour votre besoin. Les chiffres
-              ci-dessous sont donc des ordres de grandeur, selon configuration et engagement —
-              jamais des prix garantis.
+              européens (opérateurs de datacenters, clouds GPU) pour votre besoin. Le prix dépend
+              donc du fournisseur, de la configuration et de l'engagement : il est affiché sur
+              chaque offre publiée.
             </p>
           </header>
 
           <section className="space-y-4">
-            <h2 className="text-3xl font-bold">
-              Location GPU : prix indicatifs par gamme (€/GPU/h)
-            </h2>
+            <h2 className="text-3xl font-bold">Convertir une mensualité en €/GPU/h</h2>
             <p className="text-muted-foreground leading-relaxed">
               Notre catalogue porte sur des configurations dédiées (bare metal chez nos
               fournisseurs partenaires), facturées au mois, avec d'éventuels frais d'installation.
-              L'équivalent horaire ci-dessous est calculé sur une base de 730 heures par mois, hors
-              frais d'installation, pour faciliter la comparaison avec les clouds GPU à la demande.
+              Les clouds GPU à la demande affichent, eux, un prix à l'heure. Pour comparer les
+              deux, divisez la mensualité par le nombre de GPU, puis par 730, le nombre moyen
+              d'heures dans un mois.
             </p>
-            <h3 className="text-xl font-semibold">NVIDIA H100 80 Go — ≈ 2,9 à 3,8 €/GPU/h</h3>
             <p className="text-muted-foreground leading-relaxed">
-              Le prix d'un GPU H100 à l'heure ressort entre environ 2,9 et 3,8 €/GPU/h sur notre
-              catalogue. Les offres portent sur des clusters dédiés de 8 à 16 GPU à Francfort,
-              Paris ou Amsterdam, livrés en 24 h à 96 h, avec des SLA de 99,9 % à 99,99 %. C'est la
-              gamme que nous recommandons pour l'entraînement et le fine-tuning de grands modèles.
+              Autrement dit, 730 € par GPU et par mois équivalent à 1 €/GPU/h. C'est une règle de
+              calcul, non un tarif.
             </p>
-            <h3 className="text-xl font-semibold">NVIDIA A100 80 Go — ≈ 1,6 à 1,8 €/GPU/h</h3>
             <p className="text-muted-foreground leading-relaxed">
-              Les pods A100 de 4 à 8 GPU, à Varsovie et Madrid, se situent autour de 1,6 à 1,8
-              €/GPU/h (SLA 99,5 %). Comptez 6 à 7 jours de délai : un compromis pertinent quand le
-              calendrier le permet.
-            </p>
-            <h3 className="text-xl font-semibold">NVIDIA L40S 48 Go — ≈ 1,5 €/GPU/h</h3>
-            <p className="text-muted-foreground leading-relaxed">
-              Pensée pour l'inférence, la configuration de 8 GPU L40S à Dublin revient à environ
-              1,5 €/GPU/h (délai 72 h, SLA 99,5 %).
-            </p>
-            <h3 className="text-xl font-semibold">NVIDIA RTX 4090 24 Go — ≈ 1,2 €/GPU/h</h3>
-            <p className="text-muted-foreground leading-relaxed">
-              Pour la R&D et les budgets contraints, la configuration de 8 GPU RTX 4090 à Stockholm
-              s'établit à environ 1,2 €/GPU/h (délai 48 h, SLA 99,0 %).
-            </p>
-            <h3 className="text-xl font-semibold">H200 et B200 : via l'appel au marché</h3>
-            <p className="text-muted-foreground leading-relaxed">
-              Les NVIDIA H200 (141 Go HBM3e) et B200 (Blackwell, 180 Go HBM3e) ne figurent pas à
-              notre catalogue standard à ce jour. Nous pouvons les rechercher auprès de nos
-              fournisseurs partenaires via l'appel au marché — disponibilité et tarifs à confirmer.
+              Deux précautions. Cette conversion suppose un usage continu : si vos GPU ne tournent
+              que la moitié du temps, l'heure réellement utilisée coûte deux fois plus cher. Elle
+              ne comprend pas non plus les frais d'installation, à répartir sur la durée
+              d'engagement.
             </p>
           </section>
 
@@ -123,10 +104,8 @@ export default function GpuPrixLocation() {
                 redondance, donc un tarif plus élevé.
               </li>
               <li>
-                Localisation du datacenter : les prix varient selon les places européennes ; sur
-                notre catalogue, les configurations les plus économiques sont hébergées à
-                Stockholm, Dublin, Varsovie et Madrid — l'écart tenant aussi à la génération de GPU
-                proposée sur chaque site.
+                Localisation du datacenter : les prix varient selon les places européennes,
+                notamment avec le coût de l'électricité.
               </li>
               <li>
                 Stockage et réseau : volumétrie de stockage, débit d'interconnexion et bande
@@ -144,8 +123,7 @@ export default function GpuPrixLocation() {
               Comment obtenir une offre chiffrée : l'appel au marché
             </h2>
             <p className="text-muted-foreground leading-relaxed">
-              Pour passer d'un ordre de grandeur à une offre chiffrée correspondant à votre besoin,
-              décrivez votre besoin dans notre formulaire en ligne : type de charge de travail
+              Décrivez votre besoin dans notre formulaire en ligne : type de charge de travail
               (entraînement, fine-tuning, inférence), nombre de GPU, budget et contraintes
               éventuelles.
             </p>
@@ -157,10 +135,8 @@ export default function GpuPrixLocation() {
               tableau de bord client.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Selon la configuration retenue, la capacité est mobilisable dès 24 h. Notre promesse
-              — une capacité mobilisée en 72 h par appel au marché — est tenue sur plusieurs
-              configurations phares ; seules les options les plus économiques demandent jusqu'à 7
-              jours.
+              Notre promesse : une capacité mobilisée en 72 h par appel au marché. Le délai
+              applicable reste celui affiché sur l'offre que vous retenez.
             </p>
             <Button
               asChild
@@ -177,7 +153,7 @@ export default function GpuPrixLocation() {
           <section className="space-y-4 border-t border-border/50 pt-10">
             <h2 className="text-3xl font-bold">Pour aller plus loin</h2>
             <p className="text-muted-foreground leading-relaxed">
-              Cette grille complète notre guide{" "}
+              Cette page complète notre guide{" "}
               <Link href="/gpu-as-a-service/" className="text-accent hover:underline">
                 GPU as a Service : louer de la puissance de calcul IA en Europe
               </Link>
@@ -185,8 +161,8 @@ export default function GpuPrixLocation() {
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Vos données doivent rester en Europe, voire en France ? Les offres de notre catalogue
-              sont hébergées dans l'UE (résidence des données UE, conformité RGPD), dont une
-              configuration à Paris. Consultez notre page dédiée au{" "}
+              sont hébergées dans l'UE (résidence des données UE, conformité RGPD). Consultez notre
+              page dédiée au{" "}
               <Link
                 href="/gpu-as-a-service/gpu-souverain-france/"
                 className="text-accent hover:underline"
@@ -203,10 +179,10 @@ export default function GpuPrixLocation() {
               <div className="space-y-2">
                 <h3 className="text-xl font-semibold">Quel est le prix d'un GPU H100 à l'heure ?</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Entre environ 2,9 et 3,8 €/GPU/h en équivalent horaire sur notre catalogue (base
-                  730 h/mois, hors installation), selon configuration, engagement et SLA. Ce sont
-                  des ordres de grandeur ; une offre chiffrée correspondant à votre besoin
-                  s'obtient via l'appel au marché.
+                  Il n'existe pas de tarif unique : le prix dépend de la configuration, de
+                  l'engagement, du SLA et de la localisation. Chaque offre publiée affiche sa
+                  mensualité ; divisez-la par le nombre de GPU, puis par 730 heures, pour obtenir
+                  l'équivalent en €/GPU/h.
                 </p>
               </div>
               <div className="space-y-2">
@@ -240,8 +216,8 @@ export default function GpuPrixLocation() {
                   Sous quel délai la capacité est-elle disponible ?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Selon la configuration : dès 24 h pour certaines offres H100, 72 h sur plusieurs
-                  configurations phares, et jusqu'à 7 jours pour les options les plus économiques.
+                  Cela dépend du fournisseur et de la configuration : un délai indicatif est
+                  affiché sur chaque offre publiée.
                 </p>
               </div>
             </div>

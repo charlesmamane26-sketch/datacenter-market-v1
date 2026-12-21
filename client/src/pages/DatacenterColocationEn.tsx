@@ -151,8 +151,7 @@ export default function DatacenterColocationEn() {
               Colocation is not part of our standard catalogue, which currently focuses on
               dedicated GPU configurations. It is mobilised through the market call: describe your
               need (number of racks or power, density, location, compliance constraints) and we
-              consult partner datacenter operators — the same players that host the GPU offers on
-              our marketplace.
+              consult partner datacenter operators.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               You receive offers normalised on the criteria above, genuinely comparable —
