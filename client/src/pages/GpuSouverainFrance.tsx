@@ -121,8 +121,10 @@ export default function GpuSouverainFrance() {
             <p className="text-muted-foreground leading-relaxed">
               Notre rôle est celui d'un intermédiaire. Vous décrivez votre besoin (type de charge
               de travail, nombre de GPU, budget, contraintes de localisation) ; notre moteur de
-              comparaison confronte le catalogue et vous propose jusqu'à trois offres de
-              fournisseurs partenaires. Commande et paiement se font en ligne, puis le fournisseur
+              comparaison confronte le GPU et le budget indiqués au catalogue et vous propose
+              jusqu'à trois offres de fournisseurs partenaires. Il ne filtre pas selon la
+              localisation : celle-ci est affichée sur chaque offre, et vos contraintes nous sont
+              transmises avec la demande. Commande et paiement se font en ligne, puis le fournisseur
               provisionne l'infrastructure, dont vous suivez le déploiement depuis votre tableau de
               bord.
             </p>
@@ -189,20 +191,20 @@ export default function GpuSouverainFrance() {
             </h2>
             <p className="text-muted-foreground leading-relaxed">
               La souveraineté ne se limite pas à la localisation : elle inclut la capacité à
-              changer de fournisseur. Les offres de notre catalogue sont des souscriptions
-              mensuelles sur infrastructure dédiée, ce qui limite l'engagement dans le temps par
-              rapport à des contrats pluriannuels.
+              changer de fournisseur. Les offres de notre catalogue sont facturées au mois ; faites
+              confirmer par le fournisseur la durée minimale et les conditions de résiliation avant
+              de vous engager.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Une infrastructure dédiée joue aussi en votre faveur : vous installez votre propre
+              Une infrastructure dédiée joue en votre faveur : vous installez votre propre
               pile logicielle (orchestrateur, conteneurs, frameworks) plutôt que des services
               managés propriétaires (lock-in). Cela réduit le coût d'une migration, sans le
               supprimer — documentez sauvegardes et exports dès le départ.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Prêt à comparer des offres hébergées en UE ? Décrivez votre workload : vous recevez
-              jusqu'à trois propositions de nos fournisseurs partenaires — meilleur rapport
-              qualité/prix, déploiement le plus rapide, prix le plus bas.
+              jusqu'à trois propositions de nos fournisseurs partenaires — meilleur compromis entre
+              prix et délai, déploiement le plus rapide, mensualité la plus basse.
             </p>
             <Button
               asChild

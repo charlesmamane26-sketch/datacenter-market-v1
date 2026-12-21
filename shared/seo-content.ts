@@ -21,12 +21,12 @@ export const GAAS_FAQ: FaqItem[] = [
   {
     question: "Pourquoi comparer les offres GPU as a Service via une place de marché ?",
     answer:
-      "Parce que les offres sont difficiles à comparer. DatacenterMarket présente son catalogue dans un format commun — prix mensuel, délai indicatif, SLA et localisation — afin de comparer les configurations actuellement référencées.",
+      "Parce que les offres sont difficiles à comparer. DatacenterMarket présente les offres publiées dans un format commun — prix mensuel, délai indicatif, SLA et localisation — afin d'en faciliter la comparaison.",
   },
   {
     question: "Qu'est-ce que le GPU as a Service ?",
     answer:
-      "C'est la location de puissance de calcul GPU hébergée en datacenter, en souscription mensuelle, plutôt que l'achat de serveurs. DatacenterMarket permet de comparer les configurations européennes actuellement référencées dans son catalogue.",
+      "C'est la location de puissance de calcul GPU hébergée en datacenter, en souscription mensuelle, plutôt que l'achat de serveurs. DatacenterMarket permet de comparer jusqu'à trois offres publiées, selon leur prix, leur délai indicatif, leur SLA et leur localisation.",
   },
   {
     question: "Combien coûte la location d'un GPU H100 ?",
@@ -70,12 +70,12 @@ export const GAAS_FAQ_EN: FaqItem[] = [
   {
     question: "Why compare GPU-as-a-Service offers through a marketplace?",
     answer:
-      "GPU offers are difficult to compare. DatacenterMarket presents its current catalogue in one format — monthly price, indicative lead time, SLA and location — so referenced configurations can be compared consistently.",
+      "GPU offers are difficult to compare. DatacenterMarket presents published offers in one format — monthly price, indicative lead time, SLA and location — so they can be compared consistently.",
   },
   {
     question: "What is GPU as a Service?",
     answer:
-      "It is renting datacenter-hosted GPU compute on a monthly subscription instead of buying servers. DatacenterMarket lets you compare the European configurations currently referenced in its catalogue.",
+      "It is renting datacenter-hosted GPU compute on a monthly subscription instead of buying servers. DatacenterMarket lets you compare up to three published offers by price, indicative lead time, SLA and location.",
   },
   {
     question: "How much does it cost to rent an H100 GPU?",
@@ -90,7 +90,7 @@ export const GAAS_FAQ_EN: FaqItem[] = [
   {
     question: "Can I host GPUs in the EU under GDPR?",
     answer:
-      "The locations displayed in our catalogue are in the EU, and each offer states its own. For a 100% France requirement, contact us; availability and terms remain to be confirmed.",
+      "Every offer in our catalogue is hosted in the EU and states its location, which makes demonstrating GDPR compliance simpler. Hosting exclusively in France is possible if a published offer is located there. Otherwise, submit the requirement for review: availability and terms remain to be confirmed.",
   },
   {
     question: "Is it better to rent or buy GPUs?",
@@ -123,7 +123,7 @@ export function serviceJsonLd(base: string): object {
     name: "Comparateur d'offres GPU as a Service",
     serviceType: "Centralisation et comparaison d'offres de capacité GPU (place de marché)",
     description:
-      "DatacenterMarket compare les configurations GPU as a Service actuellement référencées dans son catalogue européen selon leur prix, leur délai indicatif, leur SLA et leur localisation.",
+      "DatacenterMarket permet de comparer jusqu'à trois offres GPU as a Service publiées, selon leur prix, leur délai indicatif, leur SLA et leur localisation.",
     provider: { "@id": absoluteUrl(base, "/#organization") },
     areaServed: "Europe",
     url: absoluteUrl(base, "/gpu-as-a-service/"),
@@ -139,7 +139,7 @@ export function serviceJsonLdEn(base: string): object {
     name: "GPU-as-a-Service offer comparison",
     serviceType: "Centralisation and comparison of GPU capacity offers (marketplace)",
     description:
-      "DatacenterMarket compares the GPU-as-a-Service configurations currently referenced in its European catalogue by price, indicative lead time, SLA and location.",
+      "DatacenterMarket lets you compare up to three published GPU-as-a-Service offers by price, indicative lead time, SLA and location.",
     provider: { "@id": absoluteUrl(base, "/#organization") },
     areaServed: "Europe",
     url: absoluteUrl(base, "/en/"),

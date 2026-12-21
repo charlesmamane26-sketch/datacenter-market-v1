@@ -15,7 +15,7 @@ import { GAAS_FAQ_EN } from "@shared/seo-content";
 
 const HOW_IT_WORKS = [
   { num: "01", title: "Describe", text: "GPU, region, budget, duration — your workload in 2 minutes." },
-  { num: "02", title: "Compare", text: "Up to 3 priced quotes side by side: best value, fastest, cheapest." },
+  { num: "02", title: "Compare", text: "Up to 3 priced offers side by side: best price/lead-time trade-off, fastest, cheapest." },
   { num: "03", title: "Provision", text: "Secure payment and go-live on the lead time shown for the option." },
 ];
 
@@ -49,7 +49,7 @@ export default function LandingEn() {
             GPU as a Service in Europe:
           </span>
           <span className="block text-[42px] font-extrabold uppercase leading-[1.08] tracking-[-0.04em] text-accent md:text-[64px]">
-            compare the available catalogue.
+            compare up to three offers.
           </span>
         </h1>
         <p className="m-0 mt-5 max-w-[680px] text-[15.5px] leading-[1.65] text-muted-foreground [text-wrap:pretty]">
@@ -101,18 +101,19 @@ export default function LandingEn() {
             <div className="flex flex-col gap-2.5 rounded-[10px] border border-border p-6">
               <h3 className="text-[16px] font-semibold uppercase tracking-[.02em]">EU-hosted</h3>
               <p className="m-0 text-[13.5px] leading-[1.6] text-muted-foreground">
-                Every catalogue offer is hosted in the European Union, so your data and compute
-                stay under EU jurisdiction.{" "}
+                Every catalogue offer is hosted in the European Union; the location is shown on each
+                offer.{" "}
                 <Link href="/en/gpu-as-a-service/sovereign-gpu-europe/" className="text-accent hover:underline">
                   Explore sovereign GPU in Europe
                 </Link>
               </p>
             </div>
             <div className="flex flex-col gap-2.5 rounded-[10px] border border-border p-6">
-              <h3 className="text-[16px] font-semibold uppercase tracking-[.02em]">GDPR by design</h3>
+              <h3 className="text-[16px] font-semibold uppercase tracking-[.02em]">Data protection</h3>
               <p className="m-0 text-[13.5px] leading-[1.6] text-muted-foreground">
-                Providers are vetted for GDPR compliance. Sovereign, single-country hosting can be
-                sourced via a market call, subject to partner availability.{" "}
+                Certifications and data-protection commitments belong to each provider: verify them
+                in the contract before you commit. Sovereign, single-country hosting can be sourced
+                via a market call, subject to partner availability.{" "}
                 <Link href="/en/gpu-as-a-service/" className="text-accent hover:underline">
                   Read the GPU-as-a-Service guide
                 </Link>
@@ -122,9 +123,7 @@ export default function LandingEn() {
               <h3 className="text-[16px] font-semibold uppercase tracking-[.02em]">GPU range</h3>
               <p className="m-0 text-[13.5px] leading-[1.6] text-muted-foreground">
                 H100 and A100 80 GB, L40S 48 GB (inference), RTX 4090 24 GB (R&amp;D), in dedicated
-                configurations, depending on the offers currently published. H200 and B200
-                requirements can be submitted for review — availability and pricing to be
-                confirmed.{" "}
+                configurations, depending on the offers currently published.{" "}
                 <Link href="/en/gpu-as-a-service/gpu-rental-pricing/" className="text-accent hover:underline">
                   Compare GPU prices in €/GPU/h
                 </Link>

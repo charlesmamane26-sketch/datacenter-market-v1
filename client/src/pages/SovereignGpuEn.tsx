@@ -49,7 +49,7 @@ export default function SovereignGpuEn() {
         <article className="space-y-12">
           <header className="space-y-4">
             <h1 className="text-4xl md:text-5xl font-bold tracking-tight">
-              Sovereign GPU: compare EU-hosted offers for your AI workloads
+              Sovereign GPU in France and the EU: how to compare offers
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
               Training a model on customer data, fine-tuning an LLM on internal documents, serving
@@ -126,10 +126,12 @@ export default function SovereignGpuEn() {
             </h2>
             <p className="text-muted-foreground leading-relaxed">
               Our role is that of an intermediary. You describe your need (workload type, number of
-              GPUs, budget, location constraints); our comparison engine matches it against the
-              catalogue and proposes up to three offers from partner providers. Ordering and payment
-              happen online, then the provider provisions the infrastructure, whose deployment you
-              track from your dashboard.
+              GPUs, budget, location constraints); our comparison engine matches the GPU and budget
+              you entered against the catalogue and proposes up to three offers from partner
+              providers. It does not filter by location: each offer shows its own, and your
+              constraints are passed on to us with the request. Ordering and payment happen online,
+              then the provider provisions the infrastructure, whose deployment you track from your
+              dashboard.
             </p>
             <h3 className="text-xl font-semibold">A catalogue hosted in the European Union</h3>
             <p className="text-muted-foreground leading-relaxed">
@@ -192,18 +194,19 @@ export default function SovereignGpuEn() {
             </h2>
             <p className="text-muted-foreground leading-relaxed">
               Sovereignty is not limited to location: it includes the ability to change providers.
-              The offers in our catalogue are monthly subscriptions on dedicated infrastructure,
-              which limits the length of commitment compared with multi-year contracts.
+              The offers in our catalogue are billed monthly; have the minimum term and termination
+              conditions confirmed by the provider before you commit.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Dedicated infrastructure also works in your favour: you install your own software
+              Dedicated infrastructure works in your favour: you install your own software
               stack (orchestrator, containers, frameworks) rather than proprietary managed services
               (lock-in). This reduces the cost of a migration without eliminating it — document your
               backups and exports from the outset.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Ready to compare EU-hosted offers? Describe your workload: you receive up to three
-              proposals from our partner providers — best value, fastest deployment, lowest price.
+              proposals from our partner providers — best trade-off between price and lead time,
+              fastest deployment, lowest monthly price.
             </p>
             <Button
               asChild

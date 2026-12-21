@@ -7,7 +7,7 @@ import { consumeRoleRedirect } from "@/lib/postLoginRedirect";
 import { getLangPref } from "@/lib/langPref";
 import { GAAS_FAQ } from "@shared/seo-content";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
-import { MarketBrand, MarketOpenChip } from "@/components/market";
+import { MarketBrand } from "@/components/market";
 
 /**
  * Home fusionnée : design « place de marché » (handoff 7a/7b) + exigences SEO
@@ -23,17 +23,10 @@ const HOW_IT_WORKS = [
   {
     num: "02",
     title: "Comparez",
-    text: "Jusqu'à 3 offres chiffrées côte à côte : meilleur rapport qualité/prix, plus rapide, moins chère.",
+    text: "Jusqu'à 3 offres chiffrées côte à côte : meilleur compromis prix/délai, plus rapide, moins chère.",
   },
   { num: "03", title: "Provisionnez", text: "Paiement sécurisé et mise en service selon le délai affiché sur l'option." },
 ];
-
-function utcNow(): string {
-  const d = new Date();
-  const hh = String(d.getUTCHours()).padStart(2, "0");
-  const mm = String(d.getUTCMinutes()).padStart(2, "0");
-  return `${hh}:${mm}`;
-}
 
 // Redirects that can fire when landing on "/" (in priority order):
 //   1. a checkout interrupted by login → resume it (authenticated, takes precedence);
@@ -74,7 +67,6 @@ export default function Home() {
   const [, setLocation] = useLocation();
   const [menuOpen, setMenuOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
-  const clock = utcNow();
 
   useEffect(() => {
     setMounted(true);
@@ -104,8 +96,6 @@ export default function Home() {
             Mon compte
           </button>
           <LanguageSwitcher />
-          <span className="font-mono text-[11.5px] tracking-[.08em] text-muted-foreground">{clock} UTC</span>
-          <MarketOpenChip />
         </div>
         {/* Mobile: 48×48 burger target */}
         <button
@@ -149,9 +139,6 @@ export default function Home() {
           <div className="flex min-h-12 items-center">
             <LanguageSwitcher />
           </div>
-          <div className="py-2">
-            <MarketOpenChip />
-          </div>
         </div>
       )}
 
@@ -189,7 +176,7 @@ export default function Home() {
               GPU as a Service :
             </span>
             <span className="block text-[42px] font-extrabold uppercase leading-[1.08] tracking-[-0.04em] text-accent md:text-[68px]">
-              comparez le catalogue disponible.
+              comparez jusqu'à trois offres.
             </span>
           </h1>
           <p className="m-0 pb-1.5 text-[14.5px] leading-[1.65] text-muted-foreground [text-wrap:pretty]">
@@ -210,7 +197,7 @@ export default function Home() {
             Demander de la capacité →
           </span>
           <span className="font-mono text-[11px] font-semibold tracking-[.1em] md:text-[12.5px]">
-            DEVIS EN ~2 MIN · DÉLAI AFFICHÉ PAR OPTION
+            DEMANDE EN ~2 MIN · DÉLAI AFFICHÉ PAR OPTION
           </span>
         </button>
       </div>

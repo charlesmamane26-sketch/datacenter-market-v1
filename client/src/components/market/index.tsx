@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 
 /**
  * Shared "place de marché" primitives (design handoff 7a/7b): chrome bar,
- * journey stepper, market-open chip, status pills, meter bars.
+ * journey stepper, status pills, meter bars.
  * All data text is JetBrains Mono; lime (--accent) is the only saturated color.
  */
 
@@ -58,21 +58,6 @@ export function MarketBrand({
   }
 
   return <div className={cn("flex items-center gap-2.5", className)}>{content}</div>;
-}
-
-/** "MARCHÉ OUVERT" chip — bordered pill with a pulsing lime dot. */
-export function MarketOpenChip({ bordered = true }: { bordered?: boolean }) {
-  return (
-    <span
-      className={cn(
-        "inline-flex items-center gap-2 font-mono text-[11px] font-semibold tracking-[.1em] text-accent",
-        bordered && "rounded-full border border-accent/40 px-[13px] py-1.5",
-      )}
-    >
-      <span className="h-1.5 w-1.5 rounded-full bg-accent animate-live-dot" />
-      MARCHÉ OUVERT
-    </span>
-  );
 }
 
 const STEPS = ["DEMANDE", "RÉSULTATS", "OFFRE", "PAIEMENT"] as const;

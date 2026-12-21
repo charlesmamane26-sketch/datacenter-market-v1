@@ -168,8 +168,10 @@ export default function DatacenterColocationEn() {
               </Link>
             </Button>
             <p className="text-sm text-muted-foreground">
-              Tip: pick the "Other" workload type in the form and detail racks, kW and constraints
-              in the free-text field — the market call takes them into account.
+              Tip: the form is in French. Choose the "Autre" (other) workload type and the "Peu
+              importe" (any) GPU, set a budget and a duration, then detail racks, kW and constraints
+              in the free-text field — the market call takes them into account. Any options shown at
+              the end are GPU rental offers, not colocation.
             </p>
           </section>
         </article>

@@ -11,7 +11,7 @@ import { isOfferSellable } from "./inventory";
  */
 
 export interface MatchCriteria {
-  /** Form value: "h100" | "a100" | "rtx4090" | "l40s" | "any" | null. */
+  /** Form value: "h100" | "h200" | "b200" | "a100" | "rtx4090" | "l40s" | "any" | null. */
   gpuRequirement?: string | null;
   /** Monthly budget in EUR. */
   monthlyBudget?: number | null;

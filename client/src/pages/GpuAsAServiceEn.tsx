@@ -91,15 +91,15 @@ export default function GpuAsAServiceEn() {
             <h3 className="text-xl font-semibold">Model training</h3>
             <p className="text-muted-foreground leading-relaxed">
               Training models — foundation or specialised — mobilises multi-GPU clusters for weeks,
-              sometimes months, and favours GPUs with large memory. NVIDIA H100 clusters are sized
-              for this use case.
+              sometimes months, and favours GPUs with large memory. NVIDIA H100 clusters are well
+              suited to this use case.
             </p>
             <h3 className="text-xl font-semibold">Fine-tuning and model adaptation</h3>
             <p className="text-muted-foreground leading-relaxed">
               Fine-tuning adapts an existing model to a domain, a language or proprietary data, at a
-              far lower cost than a full training run. Pods of 4 to 8 A100 80 GB GPUs often strike
-              the right cost/performance balance; an H100 cluster remains relevant when iterations
-              need to be fast.
+              far lower cost than a full training run. A100 80 GB configurations often strike the
+              right cost/performance balance; an H100 cluster remains relevant when iterations need
+              to be fast.
             </p>
             <h3 className="text-xl font-semibold">LLM inference in production</h3>
             <p className="text-muted-foreground leading-relaxed">
@@ -160,7 +160,7 @@ export default function GpuAsAServiceEn() {
             <p className="text-muted-foreground leading-relaxed">
               The price varies with the GPU range and generation, the cluster size, the
               commitment term, the location, the SLA level, as well as the associated network and
-              storage. Any setup fees may apply on top of the monthly subscription.
+              storage. Setup fees may apply on top of the monthly subscription.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               For the comparison method and the factors that drive variation, see{" "}
@@ -211,7 +211,8 @@ export default function GpuAsAServiceEn() {
             <h2 className="text-3xl font-bold">Sovereignty and GDPR: where do your GPUs run?</h2>
             <p className="text-muted-foreground leading-relaxed">
               Every offer in our catalogue is hosted in the European Union, with data residency in
-              the EU and GDPR compliance. The location is shown on each offer.
+              the EU, which makes demonstrating GDPR compliance simpler. The location is shown on
+              each offer.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               If your project requires 100% France hosting, we can source it via a market call,
@@ -244,8 +245,8 @@ export default function GpuAsAServiceEn() {
                 GPUs, budget and constraints, via our online form.
               </li>
               <li>
-                Compare up to three offers: our comparison engine surfaces the best value for money,
-                the fastest to deploy and the cheapest offer.
+                Compare up to three offers: our comparison engine surfaces the best trade-off
+                between price and lead time, the fastest deployment and the lowest monthly price.
               </li>
               <li>
                 Order and pay online: secure payment via Stripe, on a monthly subscription.

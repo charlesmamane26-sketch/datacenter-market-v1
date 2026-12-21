@@ -8,7 +8,7 @@ import SiteHeader from "@/components/marketing/SiteHeaderEn";
  * SEO satellite page "GPU rental pricing" (/en/gpu-as-a-service/gpu-rental-pricing).
  * Accuracy: comparison method only, no price. server/seed.ts is fictitious demo data:
  * never derive a price, lead time, SLA or location from it. A rate card may only come
- * back here from real offers. H200/B200 availability is always "to be confirmed".
+ * back here from real offers. H200/B200 without a published offer: "to be confirmed".
  */
 export default function GpuPricingEn() {
   return (
@@ -97,7 +97,7 @@ export default function GpuPricingEn() {
                 equal sizing.
               </li>
               <li>
-                Number of GPUs and interconnect: a cluster of 16 interconnected GPUs for distributed
+                Number of GPUs and interconnect: a cluster of interconnected GPUs for distributed
                 training is not priced like isolated cards.
               </li>
               <li>
@@ -105,8 +105,8 @@ export default function GpuPricingEn() {
                 requirement.
               </li>
               <li>
-                SLA level: moving from 99.0% to 99.99% availability implies more redundancy, hence a
-                higher rate.
+                SLA level: a higher availability commitment implies more redundancy, hence a higher
+                rate.
               </li>
               <li>
                 Datacenter location: prices vary across European hubs, notably with the cost of
@@ -133,9 +133,9 @@ export default function GpuPricingEn() {
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Our comparison engine matches your requirement against the catalogue and proposes up
-              to three offers: the best value for money, the fastest to deploy and the cheapest. You
-              order and pay online (Stripe payment), the provider provisions the infrastructure, and
-              you track the deployment from your client dashboard.
+              to three offers: the best trade-off between price and lead time, the fastest deployment
+              and the lowest monthly price. You order and pay online (Stripe payment), the provider
+              provisions the infrastructure, and you track the deployment from your client dashboard.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Our promise: capacity mobilised in 72 h via the market call, for configurations that
@@ -160,11 +160,11 @@ export default function GpuPricingEn() {
               <Link href="/en/gpu-as-a-service" className="text-accent hover:underline">
                 GPU as a Service: renting AI compute power in Europe
               </Link>
-              , which details GPU ranges, use cases and criteria for choosing a provider.
+              , which details GPU ranges, use cases, lead times and data sovereignty.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Do your data need to stay in Europe, or even in France? The offers in our catalogue are
-              hosted in the EU (EU data residency, GDPR compliance). See our dedicated page on{" "}
+              hosted in the EU (EU data residency). See our dedicated page on{" "}
               <Link
                 href="/en/gpu-as-a-service/sovereign-gpu-europe"
                 className="text-accent hover:underline"
@@ -199,10 +199,7 @@ export default function GpuPricingEn() {
                 <h3 className="text-xl font-semibold">Can catalogue prices change?</h3>
                 <p className="text-muted-foreground leading-relaxed">
                   Yes. DatacenterMarket is an intermediary: the catalogue is indicative and
-                  evolving, and the price depends on the offer selected at the provider
-                  (configuration, commitment, SLA, location). Putting providers in competition via
-                  the market call leads to priced offers: the price of the offer you select is the
-                  one applied at online payment.
+                  evolving. The price applied at online payment is that of the offer you select.
                 </p>
               </div>
               <div className="space-y-2">

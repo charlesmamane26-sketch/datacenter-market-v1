@@ -96,7 +96,7 @@ export const SEO_ROUTES: RouteSeo[] = [
     canonicalPath: "/",
     title: "Comparez les offres GPU as a Service | DatacenterMarket",
     description:
-      "Comparez les configurations GPU as a Service du catalogue DatacenterMarket par prix, délai indicatif, SLA et localisation européenne.",
+      "Comparez jusqu'à trois offres GPU as a Service publiées : prix, délai indicatif, SLA et localisation européenne.",
     indexable: true,
     lang: "fr",
     hreflang: HOME_HREFLANG,
@@ -107,7 +107,7 @@ export const SEO_ROUTES: RouteSeo[] = [
     canonicalPath: "/en/",
     title: "Compare GPU-as-a-Service offers | DatacenterMarket",
     description:
-      "Compare DatacenterMarket's GPU-as-a-Service catalogue by price, indicative lead time, SLA and European location.",
+      "Compare up to three published GPU-as-a-Service offers by price, indicative lead time, SLA and European location.",
     indexable: true,
     lang: "en",
     hreflang: HOME_HREFLANG,
@@ -178,7 +178,7 @@ export const SEO_ROUTES: RouteSeo[] = [
     canonicalPath: "/gpu-as-a-service/location-gpu/",
     title: "Location GPU : capacité dédiée comparée sur le marché",
     description:
-      "Louer des GPU dédiés à l'engagement mensuel : coût prévisible, performances constantes, RGPD. Offres du marché comparées en un appel.",
+      "Louer des GPU dédiés, facturés au mois : coût prévisible, performances constantes, RGPD. Offres du marché comparées en un appel.",
     indexable: true,
     lang: "fr",
     hreflang: RENTAL_HREFLANG,
@@ -249,7 +249,7 @@ export const SEO_ROUTES: RouteSeo[] = [
   {
     pattern: "/en/gpu-as-a-service/sovereign-gpu-europe",
     canonicalPath: "/en/gpu-as-a-service/sovereign-gpu-europe/",
-    title: "Sovereign GPU: compare EU-hosted offers",
+    title: "Sovereign GPU in Europe: how to compare offers",
     description:
       "Sovereign GPU: what EU or France data residency guarantees, and the criteria to check with a provider before you commit.",
     indexable: true,
@@ -412,7 +412,7 @@ export function organizationJsonLd(base: string): object {
     url: absoluteUrl(base, "/"),
     logo: absoluteUrl(base, "/favicon.svg"),
     description:
-      "La plateforme de comparaison des configurations GPU as a Service actuellement référencées dans un catalogue européen normalisé.",
+      "La plateforme de comparaison d'offres GPU as a Service, présentées dans un format commun : prix mensuel, délai indicatif, SLA et localisation.",
     // Marchés visés — signal géographique pour la France et l'UE.
     areaServed: ["FR", "BE", "LU", "CH", "EU"],
     // Profils officiels rattachés (désambiguïsation d'entité).

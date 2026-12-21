@@ -9,7 +9,7 @@ import SiteHeader from "@/components/marketing/SiteHeader";
  * Véracité : méthode de comparaison, sans aucun tarif. server/seed.ts est un
  * catalogue de démonstration, fictif : ne jamais en tirer un prix, un délai, un SLA
  * ou un lieu. Une grille ne peut revenir ici qu'à partir d'offres réelles.
- * H200/B200 : disponibilité et tarifs toujours « à confirmer ».
+ * H200/B200 : sans offre publiée, disponibilité et tarifs « à confirmer ».
  */
 export default function GpuPrixLocation() {
   return (
@@ -90,7 +90,7 @@ export default function GpuPrixLocation() {
                 4090, à dimensionnement égal.
               </li>
               <li>
-                Nombre de GPU et interconnexion : un cluster de 16 GPU interconnectés pour
+                Nombre de GPU et interconnexion : un cluster de GPU interconnectés pour
                 l'entraînement distribué ne se tarife pas comme des cartes isolées.
               </li>
               <li>
@@ -98,8 +98,8 @@ export default function GpuPrixLocation() {
                 besoin ponctuel.
               </li>
               <li>
-                Niveau de SLA : passer de 99,0 % à 99,99 % de disponibilité suppose plus de
-                redondance, donc un tarif plus élevé.
+                Niveau de SLA : un engagement de disponibilité supérieur suppose plus de redondance,
+                donc un tarif plus élevé.
               </li>
               <li>
                 Localisation du datacenter : les prix varient d'une place européenne à l'autre, en
@@ -127,10 +127,10 @@ export default function GpuPrixLocation() {
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Notre moteur de comparaison confronte votre besoin au catalogue et vous propose
-              jusqu'à trois offres : l'offre au meilleur rapport qualité/prix, la plus rapide à
-              déployer et la moins chère. Vous commandez et payez en ligne (paiement Stripe), le
-              fournisseur provisionne l'infrastructure, et vous suivez le déploiement depuis votre
-              tableau de bord client.
+              jusqu'à trois offres : l'offre au meilleur compromis entre prix et délai, la plus
+              rapide à déployer et celle dont la mensualité est la plus basse. Vous commandez et
+              payez en ligne (paiement Stripe), le fournisseur provisionne l'infrastructure, et vous
+              suivez le déploiement depuis votre tableau de bord client.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Notre promesse : une capacité mobilisée en 72 h par appel au marché, pour les
@@ -156,11 +156,11 @@ export default function GpuPrixLocation() {
               <Link href="/gpu-as-a-service/" className="text-accent hover:underline">
                 GPU as a Service : louer de la puissance de calcul IA en Europe
               </Link>
-              , qui détaille gammes, cas d'usage et critères de choix d'un fournisseur.
+              , qui détaille gammes, cas d'usage, délais et souveraineté des données.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Vos données doivent rester en Europe, voire en France ? Les offres de notre catalogue
-              sont hébergées dans l'UE (résidence des données UE, conformité RGPD). Consultez notre
+              sont hébergées dans l'UE (résidence des données dans l'UE). Consultez notre
               page dédiée au{" "}
               <Link
                 href="/gpu-as-a-service/gpu-souverain-france/"
@@ -196,10 +196,8 @@ export default function GpuPrixLocation() {
                 <h3 className="text-xl font-semibold">Les prix du catalogue peuvent-ils changer ?</h3>
                 <p className="text-muted-foreground leading-relaxed">
                   Oui. DatacenterMarket est un intermédiaire : le catalogue est indicatif et
-                  évolutif, et le prix dépend de l'offre retenue chez le fournisseur (configuration,
-                  engagement, SLA, localisation). La mise en concurrence via l'appel au marché
-                  aboutit à des offres chiffrées : le prix de l'offre que vous retenez est celui
-                  appliqué lors du paiement en ligne.
+                  évolutif. Le prix appliqué lors du paiement en ligne est celui de l'offre que vous
+                  retenez.
                 </p>
               </div>
               <div className="space-y-2">

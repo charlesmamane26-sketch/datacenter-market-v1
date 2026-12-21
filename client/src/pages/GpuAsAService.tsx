@@ -95,14 +95,14 @@ export default function GpuAsAService() {
             <p className="text-muted-foreground leading-relaxed">
               L'entraînement de modèles — de fondation ou spécialisés — mobilise des clusters
               multi-GPU pendant des semaines, parfois des mois, et privilégie les GPU à forte
-              capacité mémoire. Les clusters NVIDIA H100 sont dimensionnés pour ce cas d'usage.
+              capacité mémoire. Les clusters NVIDIA H100 sont adaptés à ce cas d'usage.
             </p>
             <h3 className="text-xl font-semibold">Fine-tuning et adaptation de modèles</h3>
             <p className="text-muted-foreground leading-relaxed">
               Le fine-tuning adapte un modèle existant à un domaine, une langue ou des données
-              propriétaires, pour un coût bien moindre qu'un entraînement complet. Des pods de 4 à
-              8 GPU A100 80 Go offrent souvent le bon compromis coût/performance ; un cluster H100
-              reste pertinent quand les itérations doivent être rapides.
+              propriétaires, pour un coût bien moindre qu'un entraînement complet. Les
+              configurations A100 80 Go offrent souvent le bon compromis coût/performance ; un
+              cluster H100 reste pertinent quand les itérations doivent être rapides.
             </p>
             <h3 className="text-xl font-semibold">Inférence LLM en production</h3>
             <p className="text-muted-foreground leading-relaxed">
@@ -219,8 +219,8 @@ export default function GpuAsAService() {
             <h2 className="text-3xl font-bold">Souveraineté et RGPD : où tournent vos GPU ?</h2>
             <p className="text-muted-foreground leading-relaxed">
               Toutes les offres de notre catalogue sont hébergées dans l'Union européenne, avec
-              résidence des données dans l'UE et conformité RGPD. La localisation est affichée sur
-              chaque offre.
+              résidence des données dans l'UE, ce qui simplifie la démonstration de votre conformité
+              au RGPD. La localisation est affichée sur chaque offre.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Si votre projet exige un hébergement 100 % France, nous pouvons le rechercher via
@@ -254,7 +254,8 @@ export default function GpuAsAService() {
               </li>
               <li>
                 Comparez jusqu'à trois offres : notre moteur de comparaison retient l'offre au
-                meilleur rapport qualité/prix, la plus rapide à déployer et la moins chère.
+                meilleur compromis entre prix et délai, la plus rapide à déployer et celle dont la
+                mensualité est la plus basse.
               </li>
               <li>
                 Commandez et payez en ligne : paiement sécurisé via Stripe, en souscription

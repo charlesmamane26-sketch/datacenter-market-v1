@@ -156,9 +156,11 @@ export default function LocationGpu() {
               </li>
             </ul>
             <p className="text-muted-foreground leading-relaxed">
-              C'est exactement ce que fait l'appel au marché DatacenterMarket : vos critères sont
-              soumis aux fournisseurs partenaires, et vous recevez jusqu'à trois offres normalisées
-              sur ces quatre axes — commandables et payables en ligne.
+              L'appel au marché DatacenterMarket suit la même logique : vos critères sont soumis aux
+              fournisseurs partenaires, et vous recevez jusqu'à trois offres présentées dans un même
+              format (mensualité, délai indicatif, SLA et localisation), commandables et payables en
+              ligne. Les frais d'installation figurent sur la fiche de chaque offre ; le réseau et
+              les pénalités restent à vérifier auprès du fournisseur.
             </p>
             <Button
               asChild

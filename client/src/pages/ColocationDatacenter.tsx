@@ -174,8 +174,10 @@ export default function ColocationDatacenter() {
               </Link>
             </Button>
             <p className="text-sm text-muted-foreground">
-              Astuce : choisissez le type « Autre » dans le formulaire et précisez baies, kW et
-              contraintes dans le champ libre — l'appel au marché en tient compte.
+              Astuce : choisissez le type « Autre » et le GPU « Peu importe », indiquez budget et
+              durée, puis précisez baies, kW et contraintes dans le champ libre — l'appel au marché
+              en tient compte. Les options éventuellement affichées à l'issue du formulaire portent
+              sur la location de GPU, non sur la colocation.
             </p>
           </section>
         </article>

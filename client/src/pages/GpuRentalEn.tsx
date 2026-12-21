@@ -51,7 +51,8 @@ export default function GpuRentalEn() {
             <p className="text-muted-foreground leading-relaxed">
               DatacenterMarket centralises GPU rental offers from European providers and normalises
               them (monthly price, mobilisation lead time, SLA, location): describe your need once
-              and compare up to three firm quotes instead of prospecting providers one by one.
+              and compare up to three priced options from the catalogue instead of prospecting
+              providers one by one.
             </p>
           </header>
 
@@ -149,9 +150,11 @@ export default function GpuRentalEn() {
               </li>
             </ul>
             <p className="text-muted-foreground leading-relaxed">
-              That is exactly what the DatacenterMarket market call does: your criteria are
-              submitted to partner providers, and you receive up to three quotes normalised on
-              those four axes — ordered and paid online.
+              The DatacenterMarket market call follows the same logic: your criteria are submitted to
+              partner providers, and you receive up to three offers presented in one format (monthly
+              price, indicative lead time, SLA and location), which you can order and pay for online.
+              Setup fees are shown on each offer's page; network terms and penalties remain to be
+              checked with the provider.
             </p>
             <Button
               asChild
