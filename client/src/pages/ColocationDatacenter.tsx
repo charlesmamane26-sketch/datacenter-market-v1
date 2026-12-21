@@ -160,8 +160,8 @@ export default function ColocationDatacenter() {
               conformité) et nous consultons les opérateurs de datacenters partenaires.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Vous recevez des offres normalisées sur les critères ci-dessus, comparables entre
-              elles — disponibilité et conditions à confirmer par chaque opérateur.
+              Vous recevez les offres des opérateurs qui répondent, normalisées sur les critères
+              ci-dessus — disponibilité et conditions à confirmer par chaque opérateur.
             </p>
             <Button
               asChild

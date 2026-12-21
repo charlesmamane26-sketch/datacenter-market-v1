@@ -9,7 +9,7 @@ import SiteHeader from "@/components/marketing/SiteHeader";
  * Véracité : méthode de comparaison, sans aucun tarif. server/seed.ts est un
  * catalogue de démonstration, fictif : ne jamais en tirer un prix, un délai, un SLA
  * ou un lieu. Une grille ne peut revenir ici qu'à partir d'offres réelles.
- * H200/B200 hors catalogue → « à confirmer ».
+ * H200/B200 : disponibilité et tarifs toujours « à confirmer ».
  */
 export default function GpuPrixLocation() {
   return (
@@ -40,7 +40,7 @@ export default function GpuPrixLocation() {
         <article className="space-y-12">
           <header className="space-y-4">
             <h1 className="text-4xl md:text-5xl font-bold tracking-tight">
-              Prix GPU comparés : convertir chaque offre en €/GPU/h
+              Comparer les prix GPU : convertir chaque offre en €/GPU/h
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
               Combien coûte la location d'un GPU pour vos projets d'IA ? Le coût d'un GPU cloud
@@ -52,29 +52,27 @@ export default function GpuPrixLocation() {
               DatacenterMarket est une place de marché de capacité GPU : nous ne possédons ni
               n'exploitons les infrastructures, nous mettons en concurrence des fournisseurs
               européens (opérateurs de datacenters, clouds GPU) pour votre besoin. Le prix dépend
-              donc du fournisseur, de la configuration et de l'engagement : il est affiché sur
-              chaque offre publiée.
+              donc du fournisseur et de la configuration : il est affiché sur chaque offre publiée.
             </p>
           </header>
 
           <section className="space-y-4">
             <h2 className="text-3xl font-bold">Convertir une mensualité en €/GPU/h</h2>
             <p className="text-muted-foreground leading-relaxed">
-              Notre catalogue porte sur des configurations dédiées (bare metal chez nos
-              fournisseurs partenaires), facturées au mois, avec d'éventuels frais d'installation.
-              Les clouds GPU à la demande affichent, eux, un prix à l'heure. Pour comparer les
-              deux, divisez la mensualité par le nombre de GPU, puis par 730, le nombre moyen
-              d'heures dans un mois.
+              Notre catalogue porte sur des configurations dédiées, facturées au mois, avec
+              d'éventuels frais d'installation. Les clouds GPU à la demande affichent, eux, un prix
+              à l'heure. Pour comparer les deux, divisez la mensualité par le nombre de GPU, puis
+              par 730, le nombre moyen d'heures dans un mois.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Autrement dit, 730 € par GPU et par mois équivalent à 1 €/GPU/h. C'est une règle de
               calcul, non un tarif.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Deux précautions. Cette conversion suppose un usage continu : si vos GPU ne tournent
-              que la moitié du temps, l'heure réellement utilisée coûte deux fois plus cher. Elle
-              ne comprend pas non plus les frais d'installation, à répartir sur la durée
-              d'engagement.
+              Deux réserves. Cette conversion suppose un usage continu : si vos GPU ne tournent que
+              la moitié du temps, l'heure réellement utilisée coûte deux fois plus cher. Par
+              ailleurs, le résultat ne comprend pas les frais d'installation, à répartir sur la
+              durée de location prévue.
             </p>
           </section>
 
@@ -104,8 +102,8 @@ export default function GpuPrixLocation() {
                 redondance, donc un tarif plus élevé.
               </li>
               <li>
-                Localisation du datacenter : les prix varient selon les places européennes,
-                notamment avec le coût de l'électricité.
+                Localisation du datacenter : les prix varient d'une place européenne à l'autre, en
+                raison notamment du coût de l'électricité.
               </li>
               <li>
                 Stockage et réseau : volumétrie de stockage, débit d'interconnexion et bande
@@ -135,8 +133,9 @@ export default function GpuPrixLocation() {
               tableau de bord client.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Notre promesse : une capacité mobilisée en 72 h par appel au marché. Le délai
-              applicable reste celui affiché sur l'offre que vous retenez.
+              Notre promesse : une capacité mobilisée en 72 h par appel au marché, pour les
+              configurations qui le permettent. Dans tous les cas, reportez-vous au délai indicatif
+              affiché sur l'offre.
             </p>
             <Button
               asChild
@@ -182,7 +181,7 @@ export default function GpuPrixLocation() {
                   Il n'existe pas de tarif unique : le prix dépend de la configuration, de
                   l'engagement, du SLA et de la localisation. Chaque offre publiée affiche sa
                   mensualité ; divisez-la par le nombre de GPU, puis par 730 heures, pour obtenir
-                  l'équivalent en €/GPU/h.
+                  l'équivalent en €/GPU/h, hors frais d'installation.
                 </p>
               </div>
               <div className="space-y-2">
@@ -194,10 +193,10 @@ export default function GpuPrixLocation() {
                 </p>
               </div>
               <div className="space-y-2">
-                <h3 className="text-xl font-semibold">Pourquoi les prix ne sont-ils pas garantis ?</h3>
+                <h3 className="text-xl font-semibold">Les prix du catalogue peuvent-ils changer ?</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  DatacenterMarket est un intermédiaire : le catalogue est indicatif et évolutif,
-                  et le prix final dépend de l'offre retenue chez le fournisseur (configuration,
+                  Oui. DatacenterMarket est un intermédiaire : le catalogue est indicatif et
+                  évolutif, et le prix dépend de l'offre retenue chez le fournisseur (configuration,
                   engagement, SLA, localisation). La mise en concurrence via l'appel au marché
                   aboutit à des offres chiffrées : le prix de l'offre que vous retenez est celui
                   appliqué lors du paiement en ligne.
@@ -206,8 +205,8 @@ export default function GpuPrixLocation() {
               <div className="space-y-2">
                 <h3 className="text-xl font-semibold">Peut-on louer des H200 ou des B200 ?</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Pas au catalogue standard à ce jour. Nous pouvons les rechercher auprès de nos
-                  fournisseurs partenaires via l'appel au marché — disponibilité et tarifs à
+                  Oui, si une offre publiée en comporte. Sinon, nous pouvons les rechercher auprès
+                  de nos fournisseurs partenaires via l'appel au marché — disponibilité et tarifs à
                   confirmer.
                 </p>
               </div>

@@ -6,9 +6,9 @@
  *
  * Véracité : aucun prix, délai, SLA ni lieu d'hébergement chiffré ici. Le catalogue
  * de server/seed.ts est fictif (démonstration) : ces données n'existent que sur les
- * offres publiées. Les configurations hors catalogue sont présentées comme
- * indisponibles ou à étudier, sans prétendre qu'une consultation fournisseur a déjà
- * eu lieu.
+ * offres publiées. Aucune gamme n'est annoncée comme présente ou absente du
+ * catalogue : la disponibilité dépend des offres publiées, sinon elle est à étudier,
+ * sans prétendre qu'une consultation fournisseur a déjà eu lieu.
  */
 // Helper local (dupliqué de shared/seo.ts) pour garder ce module sans import :
 // seo.ts importe seo-content.ts, l'inverse créerait un cycle.
@@ -31,17 +31,17 @@ export const GAAS_FAQ: FaqItem[] = [
   {
     question: "Combien coûte la location d'un GPU H100 ?",
     answer:
-      "Le prix dépend de la taille du cluster, de la durée d'engagement, du SLA et de la localisation. Chaque offre publiée affiche sa mensualité et ses éventuels frais d'installation. Pour comparer, divisez la mensualité par le nombre de GPU, puis par 730 heures : vous obtenez un équivalent en €/GPU/h.",
+      "Le prix dépend de la taille du cluster, de la durée d'engagement, du SLA et de la localisation. Chaque offre publiée affiche sa mensualité et ses éventuels frais d'installation. Pour comparer, divisez la mensualité par le nombre de GPU, puis par 730 heures : vous obtenez un équivalent en €/GPU/h, hors frais d'installation.",
   },
   {
     question: "Quels sont les délais pour obtenir des GPU ?",
     answer:
-      "Ils dépendent du fournisseur et de la configuration. Chaque offre publiée affiche un délai indicatif de mise en service. Le délai applicable est celui affiché sur l'option choisie.",
+      "Ils dépendent du fournisseur et de la configuration. Chaque offre publiée affiche un délai indicatif de mise en service ; l'estimation à retenir est celle de l'option choisie.",
   },
   {
     question: "Peut-on héberger ses GPU en France ?",
     answer:
-      "Les localisations affichées au catalogue sont situées dans l'UE, et chaque offre précise la sienne. Pour une exigence 100 % France, contactez-nous : disponibilité et conditions restent à confirmer.",
+      "Oui, si une offre publiée est hébergée en France : chaque offre précise sa localisation, toujours dans l'UE. À défaut, contactez-nous : la disponibilité et les conditions d'un hébergement 100 % France restent à confirmer.",
   },
   {
     question: "Vaut-il mieux louer ou acheter ses GPU ?",
@@ -51,17 +51,17 @@ export const GAAS_FAQ: FaqItem[] = [
   {
     question: "Quelle gamme GPU choisir pour l'inférence LLM ?",
     answer:
-      "Le NVIDIA L40S 48 Go est conçu pour l'inférence en production. Les H200 ne figurent pas au catalogue standard et nécessitent une étude de disponibilité. Pour le prototypage à budget contraint, la RTX 4090 24 Go permet d'itérer avant le passage à l'échelle.",
+      "Le NVIDIA L40S 48 Go est conçu pour l'inférence en production. Pour de très grands modèles, le H200 offre 141 Go de mémoire ; sa disponibilité dépend des offres publiées. Pour le prototypage à budget contraint, la RTX 4090 24 Go permet d'itérer avant le passage à l'échelle.",
   },
   {
     question: "DatacenterMarket est-il un fournisseur de cloud ?",
     answer:
-      "Non. DatacenterMarket est édité par Anavim Advisory SAS et ne possède ni n'exploite l'infrastructure. Le service compare les options distinctes disponibles dans son catalogue ; leur nombre dépend des critères saisis.",
+      "Non. DatacenterMarket est édité par Anavim Advisory SAS et ne possède ni n'exploite l'infrastructure. Le service compare les options distinctes disponibles dans son catalogue ; leur nombre dépend des offres publiées et des critères saisis.",
   },
   {
     question: "Peut-on louer des H200 ou des B200 ?",
     answer:
-      "Ces gammes ne figurent pas au catalogue standard à ce jour. Vous pouvez nous transmettre le besoin pour étude, mais leur disponibilité et leurs tarifs restent à confirmer.",
+      "Oui, si une offre publiée en comporte. Sinon, transmettez-nous le besoin pour étude : disponibilité et tarifs restent à confirmer.",
   },
 ];
 
@@ -80,7 +80,7 @@ export const GAAS_FAQ_EN: FaqItem[] = [
   {
     question: "How much does it cost to rent an H100 GPU?",
     answer:
-      "The price depends on cluster size, commitment length, SLA and location. Each published offer shows its monthly price and any setup fees. To compare offers, divide the monthly price by the number of GPUs, then by 730 hours: the result is an equivalent in €/GPU/h.",
+      "The price depends on cluster size, commitment length, SLA and location. Each published offer shows its monthly price and any setup fees. To compare offers, divide the monthly price by the number of GPUs, then by 730 hours: the result is an equivalent in €/GPU/h, excluding setup fees.",
   },
   {
     question: "How fast can I get GPUs?",
@@ -100,17 +100,17 @@ export const GAAS_FAQ_EN: FaqItem[] = [
   {
     question: "Which GPU range should I choose for LLM inference?",
     answer:
-      "The NVIDIA L40S 48 GB is designed for production inference. H200 configurations are not in the standard catalogue and require an availability review. For prototyping on a constrained budget, the RTX 4090 24 GB lets you iterate before scaling up.",
+      "The NVIDIA L40S 48 GB is designed for production inference. For very large models, the H200 offers 141 GB of memory; its availability depends on the offers published. For prototyping on a constrained budget, the RTX 4090 24 GB lets you iterate before scaling up.",
   },
   {
     question: "Is DatacenterMarket a cloud provider?",
     answer:
-      "No. DatacenterMarket is operated by Anavim Advisory SAS and neither owns nor runs infrastructure. It compares the distinct options available in its catalogue; the number returned depends on the criteria supplied.",
+      "No. DatacenterMarket is operated by Anavim Advisory SAS and neither owns nor runs infrastructure. It compares the distinct options available in its catalogue; the number returned depends on the offers published and the criteria supplied.",
   },
   {
     question: "Can I rent H200 or B200 GPUs?",
     answer:
-      "These ranges are not part of the standard catalogue today. You can submit the requirement for review, but availability and pricing remain to be confirmed.",
+      "Yes, if a published offer includes them. Otherwise, submit the requirement for review: availability and pricing remain to be confirmed.",
   },
 ];
 

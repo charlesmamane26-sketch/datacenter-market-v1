@@ -89,7 +89,7 @@ export default function LocationGpu() {
               <li>
                 <strong className="text-foreground">Performances constantes :</strong> pas de
                 voisinage bruyant ni de préemption — la capacité est à vous, y compris
-                l'interconnexion (InfiniBand sur les clusters d'entraînement).
+                l'interconnexion (souvent InfiniBand sur les clusters d'entraînement).
               </li>
               <li>
                 <strong className="text-foreground">Localisation maîtrisée :</strong> vous savez
@@ -144,7 +144,7 @@ export default function LocationGpu() {
               </li>
               <li>
                 <strong className="text-foreground">Le SLA</strong> — le taux de disponibilité
-                promis, avec des pénalités contractuelles ou non.
+                promis, avec ou sans pénalités contractuelles.
               </li>
               <li>
                 <strong className="text-foreground">La localisation</strong> — pays d'hébergement

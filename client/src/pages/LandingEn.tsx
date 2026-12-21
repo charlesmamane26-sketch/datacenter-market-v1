@@ -53,9 +53,8 @@ export default function LandingEn() {
           </span>
         </h1>
         <p className="m-0 mt-5 max-w-[680px] text-[15.5px] leading-[1.65] text-muted-foreground [text-wrap:pretty]">
-          DatacenterMarket does not own the GPUs. Describe your workload and compare the European
-          configurations currently referenced in the catalogue by price, SLA and indicative
-          provisioning lead time.
+          DatacenterMarket does not own the GPUs. Describe your workload and compare up to three
+          published offers by price, SLA and indicative provisioning lead time.
         </p>
 
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -123,8 +122,9 @@ export default function LandingEn() {
               <h3 className="text-[16px] font-semibold uppercase tracking-[.02em]">GPU range</h3>
               <p className="m-0 text-[13.5px] leading-[1.6] text-muted-foreground">
                 H100 and A100 80 GB, L40S 48 GB (inference), RTX 4090 24 GB (R&amp;D), in dedicated
-                configurations, depending on the offers currently published. H200/B200 sourced on
-                request.{" "}
+                configurations, depending on the offers currently published. H200 and B200
+                requirements can be submitted for review — availability and pricing to be
+                confirmed.{" "}
                 <Link href="/en/gpu-as-a-service/gpu-rental-pricing/" className="text-accent hover:underline">
                   Compare GPU prices in €/GPU/h
                 </Link>

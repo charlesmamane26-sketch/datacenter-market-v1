@@ -85,7 +85,7 @@ export default function GpuRentalEn() {
               <li>
                 <strong className="text-foreground">Constant performance:</strong> no noisy
                 neighbours, no preemption — the capacity is yours, including the interconnect
-                (InfiniBand on training clusters).
+                (often InfiniBand on training clusters).
               </li>
               <li>
                 <strong className="text-foreground">Controlled location:</strong> you know which

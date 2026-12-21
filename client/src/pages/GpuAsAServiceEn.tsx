@@ -8,8 +8,8 @@ import { GAAS_FAQ_EN } from "@shared/seo-content";
 /**
  * English pillar SEO page "GPU as a Service" (/en/gpu-as-a-service).
  * Accuracy: no price, lead time, SLA or location taken from server/seed.ts, which is
- * fictitious demo data; published offers carry those figures. H200/B200 are outside the
- * catalogue → "to be confirmed via a market call".
+ * fictitious demo data; published offers carry those figures. H200/B200 without a
+ * published offer → "to be confirmed via a market call".
  */
 export default function GpuAsAServiceEn() {
   return (
@@ -71,9 +71,9 @@ export default function GpuAsAServiceEn() {
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Compared with the large generalist clouds, a marketplace like DatacenterMarket
-              introduces competition: your requirement is put to the offers of several European
-              providers rather than the price list of a single player. Configurations are dedicated
-              (bare metal at our partner providers) and billed monthly.
+              introduces competition: your requirement is matched against every published offer,
+              whichever provider it comes from, rather than the price list of a single player.
+              Configurations are dedicated and billed monthly.
             </p>
             <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
               <li>Fast access to recent GPUs, without buying hardware</li>
@@ -126,14 +126,14 @@ export default function GpuAsAServiceEn() {
             <h3 className="text-xl font-semibold">NVIDIA H200: 141 GB of HBM3e</h3>
             <p className="text-muted-foreground leading-relaxed">
               The H200 raises onboard memory to 141 GB of HBM3e, an advantage for inference of very
-              large models and long contexts. Absent from our standard catalogue to date, it can be
+              large models and long contexts. If it is not among the published offers, it can be
               sourced via a market call — availability and pricing to be confirmed.
             </p>
             <h3 className="text-xl font-semibold">NVIDIA B200 (Blackwell): 180 GB of HBM3e</h3>
             <p className="text-muted-foreground leading-relaxed">
-              The B200, on the Blackwell architecture, carries 180 GB of HBM3e. Also absent from the
-              standard catalogue, it can be the subject of a consultation with our partner providers
-              — availability and pricing to be confirmed.
+              The B200, on the Blackwell architecture, carries 180 GB of HBM3e. If no published offer
+              includes it, it too can be the subject of a consultation with our partner providers —
+              availability and pricing to be confirmed.
             </p>
             <h3 className="text-xl font-semibold">NVIDIA A100 80 GB: the proven value for money</h3>
             <p className="text-muted-foreground leading-relaxed">
@@ -201,9 +201,9 @@ export default function GpuAsAServiceEn() {
               shows an indicative provisioning lead time.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Our product promise: capacity mobilised within 72 hours through a market call on the
-              flagship configurations — to be compared with server purchase cycles (order, delivery,
-              installation), which are significantly longer.
+              Our product promise: capacity mobilised within 72 hours through a market call, for
+              configurations that allow it — to be compared with server purchase cycles (order,
+              delivery, installation), which are significantly longer.
             </p>
           </section>
 

@@ -154,8 +154,8 @@ export default function DatacenterColocationEn() {
               consult partner datacenter operators.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              You receive offers normalised on the criteria above, genuinely comparable —
-              availability and terms to be confirmed by each operator.
+              You receive the offers of the operators that respond, normalised on the criteria above
+              — availability and terms to be confirmed by each operator.
             </p>
             <Button
               asChild

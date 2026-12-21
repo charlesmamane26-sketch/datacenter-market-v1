@@ -39,7 +39,7 @@ export default function GpuSouverainFrance() {
         <article className="space-y-12">
           <header className="space-y-4">
             <h1 className="text-4xl md:text-5xl font-bold tracking-tight">
-              GPU souverain : comparer les offres hébergées en France et en UE
+              GPU souverain en France et dans l'UE : comment comparer les offres
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
               Entraîner un modèle sur des données clients, affiner un LLM sur des documents
@@ -129,7 +129,7 @@ export default function GpuSouverainFrance() {
             <h3 className="text-xl font-semibold">Un catalogue hébergé dans l'Union européenne</h3>
             <p className="text-muted-foreground leading-relaxed">
               Toutes les configurations de notre catalogue sont situées dans l'UE. Il s'agit
-              d'infrastructures dédiées (bare metal), en souscription mensuelle.
+              d'infrastructures dédiées, en souscription mensuelle.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Chaque offre publiée affiche sa localisation, sa mensualité, son SLA et son délai
@@ -194,10 +194,10 @@ export default function GpuSouverainFrance() {
               rapport à des contrats pluriannuels.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Le bare metal dédié joue aussi en votre faveur : vous installez votre propre pile
-              logicielle (orchestrateur, conteneurs, frameworks) plutôt que des services managés
-              propriétaires (lock-in). Cela réduit le coût d'une migration, sans le supprimer —
-              documentez sauvegardes et exports dès le départ.
+              Une infrastructure dédiée joue aussi en votre faveur : vous installez votre propre
+              pile logicielle (orchestrateur, conteneurs, frameworks) plutôt que des services
+              managés propriétaires (lock-in). Cela réduit le coût d'une migration, sans le
+              supprimer — documentez sauvegardes et exports dès le départ.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Prêt à comparer des offres hébergées en UE ? Décrivez votre workload : vous recevez
@@ -244,7 +244,7 @@ export default function GpuSouverainFrance() {
                   Puis-je héberger mes workloads IA uniquement en France ?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Oui, si une offre publiée est localisée en France : chaque offre affiche sa
+                  Oui, si une offre publiée est hébergée en France : chaque offre affiche sa
                   localisation. À défaut, nous sollicitons nos fournisseurs partenaires via l'appel
                   au marché ; la disponibilité est à confirmer au cas par cas.
                 </p>

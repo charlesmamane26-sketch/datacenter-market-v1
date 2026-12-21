@@ -96,7 +96,7 @@ const STEP_TITLES: Record<
   },
   contact: {
     title: "Vos coordonnées",
-    sub: "Où envoyer les options disponibles pour votre demande ?",
+    sub: "Comment vous recontacter au sujet de votre demande ?",
     label: "ÉTAPE 4/4 — CONTACT",
     next: "DERNIÈRE ÉTAPE",
   },
@@ -178,7 +178,9 @@ export default function WorkloadForm() {
   const poolRange =
     poolPrices.length > 0
       ? `${fmtEUR(Math.min(...poolPrices))} — ${fmtEUR(Math.max(...poolPrices))}/MOIS HT`
-      : "AFFINEZ POUR VOIR LA FOURCHETTE";
+      : catalogue && !catalogueError
+        ? "AUCUNE OFFRE PUBLIÉE NE CORRESPOND"
+        : "—";
 
   const labelOf = (
     options: { value: string; label: string }[],
@@ -623,7 +625,7 @@ export default function WorkloadForm() {
                       Envoi en cours…
                     </>
                   ) : (
-                    "Envoyer & obtenir mes offres →"
+                    "Envoyer ma demande →"
                   )}
                 </button>
               )}
@@ -665,7 +667,7 @@ export default function WorkloadForm() {
               </div>
               <div className="flex flex-col gap-[5px] border-t border-border/70 pt-3.5">
                 <span className="text-[22px] font-bold text-accent">
-                  {catalogueError ? "—" : matchingPool.length}{" "}
+                  {catalogueError || !catalogue ? "—" : matchingPool.length}{" "}
                   <span className="text-[12px] font-medium text-muted-foreground">
                     options du catalogue
                   </span>

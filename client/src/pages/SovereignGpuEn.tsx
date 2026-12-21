@@ -133,8 +133,8 @@ export default function SovereignGpuEn() {
             </p>
             <h3 className="text-xl font-semibold">A catalogue hosted in the European Union</h3>
             <p className="text-muted-foreground leading-relaxed">
-              Every configuration in our catalogue is located in the EU. These are dedicated (bare
-              metal) infrastructures, on a monthly subscription.
+              Every configuration in our catalogue is located in the EU. These are dedicated
+              infrastructures, on a monthly subscription.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Each published offer shows its location, monthly price, SLA and indicative
@@ -196,8 +196,8 @@ export default function SovereignGpuEn() {
               which limits the length of commitment compared with multi-year contracts.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Dedicated bare metal also works in your favour: you install your own software stack
-              (orchestrator, containers, frameworks) rather than proprietary managed services
+              Dedicated infrastructure also works in your favour: you install your own software
+              stack (orchestrator, containers, frameworks) rather than proprietary managed services
               (lock-in). This reduces the cost of a migration without eliminating it — document your
               backups and exports from the outset.
             </p>

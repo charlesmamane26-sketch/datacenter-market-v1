@@ -193,9 +193,9 @@ export default function Home() {
             </span>
           </h1>
           <p className="m-0 pb-1.5 text-[14.5px] leading-[1.65] text-muted-foreground [text-wrap:pretty]">
-            DatacenterMarket ne possède pas les GPU. Décrivez votre workload et comparez les
-            configurations européennes actuellement référencées, selon leur prix, leur SLA et
-            leur délai indicatif de mise en service.
+            DatacenterMarket ne possède pas les GPU. Décrivez votre workload et comparez jusqu'à
+            trois offres publiées, selon leur prix, leur SLA et leur délai indicatif de mise en
+            service.
           </p>
         </div>
       </div>
@@ -256,8 +256,8 @@ export default function Home() {
             <div className="flex flex-col gap-2.5 rounded-[10px] border border-border p-6">
               <h3 className="text-[16px] font-semibold uppercase tracking-[.02em]">Tarifs</h3>
               <p className="m-0 text-[13.5px] leading-[1.6] text-muted-foreground">
-                Chaque offre publiée affiche sa mensualité. Pour comparer deux offres, ramenez-les à
-                un même prix par GPU et par heure.{" "}
+                Chaque offre publiée affiche sa mensualité. Pour comparer deux offres, ramenez leurs
+                prix à une même unité : l'euro par GPU et par heure.{" "}
                 <Link href="/gpu-as-a-service/prix-location-gpu/" className="text-accent hover:underline">
                   Comparer les prix GPU en €/GPU/h
                 </Link>

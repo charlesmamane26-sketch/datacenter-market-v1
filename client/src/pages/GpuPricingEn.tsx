@@ -8,7 +8,7 @@ import SiteHeader from "@/components/marketing/SiteHeaderEn";
  * SEO satellite page "GPU rental pricing" (/en/gpu-as-a-service/gpu-rental-pricing).
  * Accuracy: comparison method only, no price. server/seed.ts is fictitious demo data:
  * never derive a price, lead time, SLA or location from it. A rate card may only come
- * back here from real offers. H200/B200 are outside the catalogue → "to be confirmed".
+ * back here from real offers. H200/B200 availability is always "to be confirmed".
  */
 export default function GpuPricingEn() {
   return (
@@ -48,29 +48,29 @@ export default function GpuPricingEn() {
         <article className="space-y-12">
           <header className="space-y-4">
             <h1 className="text-4xl md:text-5xl font-bold tracking-tight">
-              GPU prices compared: convert every offer to €/GPU/h
+              How to compare GPU prices: convert every offer to €/GPU/h
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
               How much does it cost to rent a GPU for your AI projects? The cost of a dedicated
               cloud GPU varies widely depending on the card generation, the cluster size and the
-              commitment length. This page explains how to bring dissimilar offers to a single
-              unit, euros per GPU per hour, and which items to check before you decide.
+              commitment length. This page explains how to convert dissimilar offers to a single
+              unit, euros per GPU per hour, and what to check before you decide.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               DatacenterMarket is a GPU-capacity marketplace: we neither own nor operate the
               infrastructure, we put European providers (datacenter operators, GPU clouds) in
-              competition for your requirement. The price therefore depends on the provider, the
-              configuration and the commitment: it is shown on each published offer.
+              competition for your requirement. The price therefore depends on the provider and the
+              configuration: it is shown on each published offer.
             </p>
           </header>
 
           <section className="space-y-4">
             <h2 className="text-3xl font-bold">Converting a monthly price to €/GPU/h</h2>
             <p className="text-muted-foreground leading-relaxed">
-              Our catalogue covers dedicated configurations (bare metal at our partner providers),
-              billed monthly, with possible setup fees. On-demand GPU clouds quote an hourly price.
-              To compare the two, divide the monthly price by the number of GPUs, then by 730, the
-              average number of hours in a month.
+              Our catalogue covers dedicated configurations, billed monthly, with possible setup
+              fees. On-demand GPU clouds quote an hourly price. To compare the two, divide the
+              monthly price by the number of GPUs, then by 730, the average number of hours in a
+              month.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               In other words, €730 per GPU per month is equivalent to €1/GPU/h. This is a
@@ -79,7 +79,7 @@ export default function GpuPricingEn() {
             <p className="text-muted-foreground leading-relaxed">
               Two caveats. The conversion assumes continuous use: if your GPUs run only half the
               time, each hour actually used costs twice as much. It also excludes setup fees, which
-              should be spread over the commitment period.
+              should be spread over the period you plan to rent.
             </p>
           </section>
 
@@ -138,8 +138,8 @@ export default function GpuPricingEn() {
               you track the deployment from your client dashboard.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Our promise: capacity mobilised in 72 h via the market call. The applicable lead time
-              remains the one shown on the offer you select.
+              Our promise: capacity mobilised in 72 h via the market call, for configurations that
+              allow it. In every case, refer to the indicative lead time shown on the offer.
             </p>
             <Button
               asChild
@@ -160,7 +160,7 @@ export default function GpuPricingEn() {
               <Link href="/en/gpu-as-a-service" className="text-accent hover:underline">
                 GPU as a Service: renting AI compute power in Europe
               </Link>
-              , which details tiers, use cases and criteria for choosing a provider.
+              , which details GPU ranges, use cases and criteria for choosing a provider.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Do your data need to stay in Europe, or even in France? The offers in our catalogue are
@@ -183,7 +183,8 @@ export default function GpuPricingEn() {
                 <p className="text-muted-foreground leading-relaxed">
                   There is no single rate: the price depends on the configuration, the commitment,
                   the SLA and the location. Each published offer shows its monthly price; divide it
-                  by the number of GPUs, then by 730 hours, to get the equivalent in €/GPU/h.
+                  by the number of GPUs, then by 730 hours, to get the equivalent in €/GPU/h,
+                  excluding setup fees.
                 </p>
               </div>
               <div className="space-y-2">
@@ -195,20 +196,20 @@ export default function GpuPricingEn() {
                 </p>
               </div>
               <div className="space-y-2">
-                <h3 className="text-xl font-semibold">Why are the prices not guaranteed?</h3>
+                <h3 className="text-xl font-semibold">Can catalogue prices change?</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  DatacenterMarket is an intermediary: the catalogue is indicative and evolving, and
-                  the final price depends on the offer selected at the provider (configuration,
-                  commitment, SLA, location). Putting providers in competition via the market call
-                  leads to priced offers: the price of the offer you select is the one applied at
-                  online payment.
+                  Yes. DatacenterMarket is an intermediary: the catalogue is indicative and
+                  evolving, and the price depends on the offer selected at the provider
+                  (configuration, commitment, SLA, location). Putting providers in competition via
+                  the market call leads to priced offers: the price of the offer you select is the
+                  one applied at online payment.
                 </p>
               </div>
               <div className="space-y-2">
                 <h3 className="text-xl font-semibold">Can I rent H200 or B200 GPUs?</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Not in the standard catalogue to date. We can source them from our partner
-                  providers via the market call — availability and pricing to be confirmed.
+                  Yes, if a published offer includes them. Otherwise, we can source them from our
+                  partner providers via the market call — availability and pricing to be confirmed.
                 </p>
               </div>
               <div className="space-y-2">

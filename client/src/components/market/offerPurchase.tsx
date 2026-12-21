@@ -95,7 +95,7 @@ export function TechSummaryCard({ offer }: { offer: PurchasableOffer }) {
         />
         <Cell label="CPU" value={`${offer.cpuCores} cœurs`} />
         <Cell label="MÉMOIRE" value={`${offer.ramGb} Go RAM`} />
-        <Cell label="STOCKAGE" value={`${offer.storageGb} Go NVMe`} />
+        <Cell label="STOCKAGE" value={`${offer.storageGb} Go`} />
       </div>
     </div>
   );

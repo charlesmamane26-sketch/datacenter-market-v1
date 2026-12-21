@@ -8,9 +8,9 @@ import { GAAS_FAQ } from "@shared/seo-content";
 /**
  * Page pilier SEO « GPU as a Service » (/gpu-as-a-service/).
  * Véracité : aucun prix, délai, SLA ni lieu tiré de server/seed.ts, catalogue de
- * démonstration fictif ; ces données figurent sur les offres publiées. H200/B200 hors
- * catalogue → « à confirmer via l'appel au marché » ([À VALIDER] : disponibilité
- * et tarifs H200/B200 ; hébergement 100 % France).
+ * démonstration fictif ; ces données figurent sur les offres publiées. H200/B200 :
+ * sans offre publiée, « à confirmer via l'appel au marché » ([À VALIDER] :
+ * disponibilité et tarifs H200/B200 ; hébergement 100 % France).
  */
 export default function GpuAsAService() {
   return (
@@ -73,10 +73,9 @@ export default function GpuAsAService() {
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Face aux grands clouds généralistes, une place de marché comme DatacenterMarket
-              introduit la mise en concurrence : votre besoin est confronté aux offres de plusieurs
-              fournisseurs européens plutôt qu'à la grille tarifaire d'un acteur unique. Les
-              configurations sont dédiées (bare metal chez nos fournisseurs partenaires) et
-              facturées mensuellement.
+              introduit la mise en concurrence : votre besoin est confronté à toutes les offres
+              publiées, quel qu'en soit le fournisseur, plutôt qu'à la grille tarifaire d'un acteur
+              unique. Les configurations sont dédiées et facturées mensuellement.
             </p>
             <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
               <li>Un accès rapide à des GPU récents, sans achat de matériel</li>
@@ -131,14 +130,14 @@ export default function GpuAsAService() {
             <h3 className="text-xl font-semibold">NVIDIA H200 : 141 Go de HBM3e</h3>
             <p className="text-muted-foreground leading-relaxed">
               Le H200 porte la mémoire embarquée à 141 Go de HBM3e, un atout pour l'inférence de
-              très grands modèles et les contextes longs. Absent de notre catalogue standard à ce
-              jour, il peut être recherché via l'appel au marché — disponibilité et tarifs à
+              très grands modèles et les contextes longs. S'il ne figure pas parmi les offres
+              publiées, il peut être recherché via l'appel au marché — disponibilité et tarifs à
               confirmer.
             </p>
             <h3 className="text-xl font-semibold">NVIDIA B200 (Blackwell) : 180 Go de HBM3e</h3>
             <p className="text-muted-foreground leading-relaxed">
-              Le B200, sur architecture Blackwell, embarque 180 Go de HBM3e. Lui aussi absent du
-              catalogue standard, il peut faire l'objet d'une consultation de nos fournisseurs
+              Le B200, sur architecture Blackwell, embarque 180 Go de HBM3e. À défaut d'offre
+              publiée, il peut lui aussi faire l'objet d'une consultation de nos fournisseurs
               partenaires — disponibilité et tarifs à confirmer.
             </p>
             <h3 className="text-xl font-semibold">NVIDIA A100 80 Go : le rapport qualité/prix éprouvé</h3>
@@ -210,9 +209,9 @@ export default function GpuAsAService() {
               un délai indicatif de mise en service.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Notre promesse produit : une capacité mobilisée en 72 h par appel au marché sur les
-              configurations phares — à comparer aux cycles d'achat de serveurs (commande,
-              livraison, installation), sensiblement plus longs.
+              Notre promesse produit : une capacité mobilisée en 72 h par appel au marché, pour les
+              configurations qui le permettent — à comparer aux cycles d'achat de serveurs
+              (commande, livraison, installation), sensiblement plus longs.
             </p>
           </section>
 
