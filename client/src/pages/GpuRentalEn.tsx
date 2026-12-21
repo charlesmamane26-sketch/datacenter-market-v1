@@ -8,7 +8,8 @@ import SiteHeader from "@/components/marketing/SiteHeaderEn";
  * SEO satellite page "GPU rental" (/en/gpu-as-a-service/gpu-rental/).
  * Targets classic rental queries ("GPU rental", "rent GPUs", "dedicated GPU
  * capacity") within the comparison positioning — see docs/SEO-ROADMAP.md.
- * Mirror of LocationGpu.tsx (FR). Facts derive from the catalogue (server/seed.ts).
+ * Mirror of LocationGpu.tsx (FR). Accuracy: no figure taken from server/seed.ts, which
+ * is fictitious demo data.
  */
 export default function GpuRentalEn() {
   return (
@@ -50,22 +51,22 @@ export default function GpuRentalEn() {
             <p className="text-muted-foreground leading-relaxed">
               DatacenterMarket centralises GPU rental offers from European providers and normalises
               them (monthly price, mobilisation lead time, SLA, location): describe your need once
-              and compare up to three firm quotes instead of prospecting providers one by one.
+              and compare up to three priced options from the catalogue instead of prospecting
+              providers one by one.
             </p>
           </header>
 
           <section className="space-y-4">
             <h2 className="text-3xl font-bold">What is classic GPU capacity rental?</h2>
             <p className="text-muted-foreground leading-relaxed">
-              It is dedicated GPU infrastructure — bare-metal servers or reserved clusters of 4 to
-              16 GPUs — hosted in a datacenter and subscribed monthly. You share neither the cards,
-              nor the memory bandwidth, nor the interconnect: the configuration is provisioned for
-              your exclusive use, under a contractual SLA.
+              It is dedicated GPU infrastructure — bare-metal servers or reserved clusters — hosted
+              in a datacenter and subscribed monthly. You share neither the cards, nor the memory
+              bandwidth, nor the interconnect: the configuration is provisioned for your exclusive
+              use, under a contractual SLA.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              On our catalogue, these configurations range from an RTX 4090 server for R&amp;D to a
-              16× H100 InfiniBand cluster for distributed training, with provisioning lead times of
-              24 hours to 7 days depending on the offer.
+              Depending on the need, the configuration ranges from a single server for R&amp;D to an
+              InfiniBand-connected cluster for distributed training.
             </p>
           </section>
 
@@ -85,7 +86,7 @@ export default function GpuRentalEn() {
               <li>
                 <strong className="text-foreground">Constant performance:</strong> no noisy
                 neighbours, no preemption — the capacity is yours, including the interconnect
-                (InfiniBand on training clusters).
+                (often InfiniBand on training clusters).
               </li>
               <li>
                 <strong className="text-foreground">Controlled location:</strong> you know which
@@ -125,19 +126,19 @@ export default function GpuRentalEn() {
             <ul className="list-disc pl-6 space-y-2 text-muted-foreground leading-relaxed">
               <li>
                 <strong className="text-foreground">The full monthly price</strong> — including
-                amortised setup fees, network and storage (see our{" "}
+                amortised setup fees, network and storage (see how to{" "}
                 <Link href="/en/gpu-as-a-service/gpu-rental-pricing/" className="text-accent hover:underline">
-                  GPU prices compared in €/GPU/h
+                  compare GPU prices in €/GPU/h
                 </Link>
                 ).
               </li>
               <li>
-                <strong className="text-foreground">The mobilisation lead time</strong> — 24 hours
-                to 7 days on our catalogue.
+                <strong className="text-foreground">The mobilisation lead time</strong> — from
+                order to go-live.
               </li>
               <li>
-                <strong className="text-foreground">The SLA</strong> — 99.0% to 99.99% depending on
-                the offer, with or without contractual penalties.
+                <strong className="text-foreground">The SLA</strong> — the availability level
+                promised, with or without contractual penalties.
               </li>
               <li>
                 <strong className="text-foreground">The location</strong> — hosting country and
@@ -149,9 +150,11 @@ export default function GpuRentalEn() {
               </li>
             </ul>
             <p className="text-muted-foreground leading-relaxed">
-              That is exactly what the DatacenterMarket market call does: your criteria are
-              submitted to partner providers, and you receive up to three quotes normalised on
-              those four axes — ordered and paid online.
+              The DatacenterMarket market call follows the same logic: your criteria are submitted to
+              partner providers, and you receive up to three offers presented in one format (monthly
+              price, indicative lead time, SLA and location), which you can order and pay for online.
+              Setup fees are shown on each offer's page; network terms and penalties remain to be
+              checked with the provider.
             </p>
             <Button
               asChild

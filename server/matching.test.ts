@@ -72,6 +72,12 @@ describe("matchOffers", () => {
     expect(m.fastest.id).toBe(2); // fastest H100
   });
 
+  it("matches a form value that has no dedicated key (H200, B200)", () => {
+    const withH200 = [...catalogue, offer({ id: 5, gpuType: "NVIDIA H200", monthlyPrice: "29000.00" })];
+    expect(matchOffers(withH200, { gpuRequirement: "h200" })!.cheapest.id).toBe(5);
+    expect(matchOffers(withH200, { gpuRequirement: "b200" })).toBeNull();
+  });
+
   it("returns null when no GPU matches", () => {
     expect(matchOffers(catalogue, { gpuRequirement: "l40s" })).toBeNull();
   });

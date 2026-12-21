@@ -7,8 +7,9 @@ import { GAAS_FAQ_EN } from "@shared/seo-content";
 
 /**
  * English pillar SEO page "GPU as a Service" (/en/gpu-as-a-service).
- * Accuracy: figures derived from the catalogue (server/seed.ts); H200/B200 are
- * outside the catalogue → "to be confirmed via a market call".
+ * Accuracy: no price, lead time, SLA or location taken from server/seed.ts, which is
+ * fictitious demo data; published offers carry those figures. H200/B200 without a
+ * published offer → "to be confirmed via a market call".
  */
 export default function GpuAsAServiceEn() {
   return (
@@ -50,8 +51,8 @@ export default function GpuAsAServiceEn() {
               quotes, with capacity mobilised within 72 hours through a market call.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              This guide covers the essentials: definition, use cases, NVIDIA ranges, indicative
-              pricing in €/GPU/h, buying versus renting, lead times and data sovereignty.
+              This guide covers the essentials: definition, use cases, NVIDIA ranges, working out
+              the cost in €/GPU/h, buying versus renting, lead times and data sovereignty.
             </p>
           </header>
 
@@ -70,9 +71,9 @@ export default function GpuAsAServiceEn() {
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Compared with the large generalist clouds, a marketplace like DatacenterMarket
-              introduces competition: your requirement is put to the offers of several European
-              providers rather than the price list of a single player. Configurations are dedicated
-              (bare metal at our partner providers) and billed monthly.
+              introduces competition: your requirement is matched against every published offer,
+              whichever provider it comes from, rather than the price list of a single player.
+              Configurations are dedicated and billed monthly.
             </p>
             <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
               <li>Fast access to recent GPUs, without buying hardware</li>
@@ -90,16 +91,15 @@ export default function GpuAsAServiceEn() {
             <h3 className="text-xl font-semibold">Model training</h3>
             <p className="text-muted-foreground leading-relaxed">
               Training models — foundation or specialised — mobilises multi-GPU clusters for weeks,
-              sometimes months, and favours GPUs with large memory. In our catalogue, the NVIDIA
-              H100 clusters of 8 to 16 GPUs, in Frankfurt, Paris or Amsterdam, are sized for this
-              use case.
+              sometimes months, and favours GPUs with large memory. NVIDIA H100 clusters are well
+              suited to this use case.
             </p>
             <h3 className="text-xl font-semibold">Fine-tuning and model adaptation</h3>
             <p className="text-muted-foreground leading-relaxed">
               Fine-tuning adapts an existing model to a domain, a language or proprietary data, at a
-              far lower cost than a full training run. Pods of 4 to 8 A100 80 GB GPUs often strike
-              the right cost/performance balance; an H100 cluster remains relevant when iterations
-              need to be fast.
+              far lower cost than a full training run. A100 80 GB configurations often strike the
+              right cost/performance balance; an H100 cluster remains relevant when iterations need
+              to be fast.
             </p>
             <h3 className="text-xl font-semibold">LLM inference in production</h3>
             <p className="text-muted-foreground leading-relaxed">
@@ -114,66 +114,56 @@ export default function GpuAsAServiceEn() {
             <h2 className="text-3xl font-bold">GPU ranges: H100, H200, B200, A100 and alternatives</h2>
             <p className="text-muted-foreground leading-relaxed">
               The memory capacities quoted are the manufacturers' public specifications. The
-              availability mentioned is that of our catalogue as of today: it is given for guidance
-              and may change.
+              availability of each range depends on the offers published when you submit your request.
             </p>
             <h3 className="text-xl font-semibold">
-              NVIDIA H100 80 GB: the top training range in our catalogue
+              NVIDIA H100 80 GB: training and intensive fine-tuning
             </h3>
             <p className="text-muted-foreground leading-relaxed">
               With 80 GB of memory, the H100 is the range we recommend first for training and
-              intensive fine-tuning. Our catalogue offers clusters of 8 to 16 GPUs in Frankfurt,
-              Paris and Amsterdam, with SLAs from 99.9% to 99.99% and lead times from 24 h to 96 h.
+              intensive fine-tuning.
             </p>
             <h3 className="text-xl font-semibold">NVIDIA H200: 141 GB of HBM3e</h3>
             <p className="text-muted-foreground leading-relaxed">
               The H200 raises onboard memory to 141 GB of HBM3e, an advantage for inference of very
-              large models and long contexts. Absent from our standard catalogue to date, it can be
+              large models and long contexts. If it is not among the published offers, it can be
               sourced via a market call — availability and pricing to be confirmed.
             </p>
             <h3 className="text-xl font-semibold">NVIDIA B200 (Blackwell): 180 GB of HBM3e</h3>
             <p className="text-muted-foreground leading-relaxed">
-              The B200, on the Blackwell architecture, carries 180 GB of HBM3e. Also absent from the
-              standard catalogue, it can be the subject of a consultation with our partner providers
-              — availability and pricing to be confirmed.
+              The B200, on the Blackwell architecture, carries 180 GB of HBM3e. If no published offer
+              includes it, it too can be the subject of a consultation with our partner providers —
+              availability and pricing to be confirmed.
             </p>
             <h3 className="text-xl font-semibold">NVIDIA A100 80 GB: the proven value for money</h3>
             <p className="text-muted-foreground leading-relaxed">
-              The A100 80 GB remains a safe bet for fine-tuning and training mid-sized models. Our
-              catalogue offers it in pods of 4 to 8 GPUs in Warsaw and Madrid, with a 99.5% SLA.
+              The A100 80 GB remains a safe bet for fine-tuning and training mid-sized models.
             </p>
             <h3 className="text-xl font-semibold">
               L40S and RTX 4090: optimised inference and R&D on a controlled budget
             </h3>
             <p className="text-muted-foreground leading-relaxed">
-              The NVIDIA L40S 48 GB, in an 8-GPU configuration in Dublin, targets production
-              inference. The RTX 4090 24 GB, in an 8-GPU configuration in Stockholm, is aimed at R&D
-              and projects on a constrained budget.
+              The NVIDIA L40S 48 GB targets production inference. The RTX 4090 24 GB is aimed at
+              R&D and projects on a constrained budget.
             </p>
           </section>
 
           <section className="space-y-4">
             <h2 className="text-3xl font-bold">
-              Indicative pricing: how much does it cost to rent a GPU?
+              Pricing: how much does it cost to rent a GPU?
             </h2>
             <p className="text-muted-foreground leading-relaxed">
-              The benchmarks below are hourly equivalents derived from the monthly prices in our
-              catalogue (basis of 730 h/month, excluding setup fees). They are orders of magnitude
-              observed, depending on configuration and commitment — never guaranteed prices.
+              Each published offer shows its monthly price. To compare configurations of different
+              sizes, divide it by the number of GPUs, then by 730 hours: the result is an
+              equivalent in €/GPU/h, excluding setup fees.
             </p>
-            <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
-              <li>NVIDIA H100 80 GB: ≈ €2.9–3.8/GPU/h</li>
-              <li>NVIDIA A100 80 GB: ≈ €1.6–1.8/GPU/h</li>
-              <li>NVIDIA L40S 48 GB: ≈ €1.5/GPU/h</li>
-              <li>NVIDIA RTX 4090 24 GB: ≈ €1.2/GPU/h</li>
-            </ul>
             <p className="text-muted-foreground leading-relaxed">
-              The final price varies with the GPU range and generation, the cluster size, the
+              The price varies with the GPU range and generation, the cluster size, the
               commitment term, the location, the SLA level, as well as the associated network and
-              storage. Any setup fees may apply on top of the monthly subscription.
+              storage. Setup fees may apply on top of the monthly subscription.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              For the range-by-range detail and the factors that drive variation, see{" "}
+              For the comparison method and the factors that drive variation, see{" "}
               <Link
                 href="/en/gpu-as-a-service/gpu-rental-pricing"
                 className="text-accent hover:underline"
@@ -205,28 +195,28 @@ export default function GpuAsAServiceEn() {
           </section>
 
           <section className="space-y-4">
-            <h2 className="text-3xl font-bold">Provisioning lead times: from 24 hours to 7 days</h2>
+            <h2 className="text-3xl font-bold">Provisioning lead times</h2>
             <p className="text-muted-foreground leading-relaxed">
-              In our catalogue: as fast as 24 h for some H100 clusters, 48 h for RTX 4090
-              configurations, 72 h for the L40S, and 6 to 7 days for A100 pods.
+              The lead time depends on the provider and the configuration. Each published offer
+              shows an indicative provisioning lead time.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Our product promise: capacity mobilised within 72 hours through a market call on the
-              flagship configurations — to be compared with server purchase cycles (order, delivery,
-              installation), which are significantly longer.
+              Our product promise: capacity mobilised within 72 hours through a market call, for
+              configurations that allow it — to be compared with server purchase cycles (order,
+              delivery, installation), which are significantly longer.
             </p>
           </section>
 
           <section className="space-y-4">
             <h2 className="text-3xl font-bold">Sovereignty and GDPR: where do your GPUs run?</h2>
             <p className="text-muted-foreground leading-relaxed">
-              Every offer in our catalogue is hosted in the European Union — Frankfurt, Paris,
-              Amsterdam, Warsaw, Madrid, Dublin, Stockholm — with data residency in the EU and GDPR
-              compliance.
+              Every offer in our catalogue is hosted in the European Union, with data residency in
+              the EU, which makes demonstrating GDPR compliance simpler. The location is shown on
+              each offer.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              One catalogue configuration is hosted in Paris. If your project requires 100% France
-              hosting, we can source it via a market call, subject to partner-provider availability.
+              If your project requires 100% France hosting, we can source it via a market call,
+              subject to partner-provider availability.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Certifications (SecNumCloud, HDS, ISO 27001…) belong to each provider: we do not claim
@@ -255,8 +245,8 @@ export default function GpuAsAServiceEn() {
                 GPUs, budget and constraints, via our online form.
               </li>
               <li>
-                Compare up to three offers: our comparison engine surfaces the best value for money,
-                the fastest to deploy and the cheapest offer.
+                Compare up to three offers: our comparison engine surfaces the best trade-off
+                between price and lead time, the fastest deployment and the lowest monthly price.
               </li>
               <li>
                 Order and pay online: secure payment via Stripe, on a monthly subscription.

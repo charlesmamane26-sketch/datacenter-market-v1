@@ -30,16 +30,16 @@
 
   <!-- Headline -->
   <text x="80" y="290" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="76" font-weight="800" letter-spacing="-2" fill="#FFFFFF">GPU as a Service :</text>
-  <text x="80" y="372" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="76" font-weight="800" letter-spacing="-2" fill="#4FD8EB">comparez le catalogue européen.</text>
+  <text x="80" y="372" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="76" font-weight="800" letter-spacing="-2" fill="#4FD8EB">comparez jusqu'à trois offres.</text>
 
   <!-- Subline -->
   <text x="82" y="436" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="27" font-weight="400" fill="#9BA6A9">La plateforme qui centralise les offres GPUaaS · fournisseurs européens · UE, RGPD.</text>
 
-  <!-- Quote chip -->
+  <!-- Comparison criteria chip -->
   <g transform="translate(80,494)">
     <rect width="392" height="66" rx="12" fill="#10171A" stroke="#26343A" stroke-width="1"/>
-    <text x="22" y="30" font-family="'JetBrains Mono',monospace" font-size="13" letter-spacing="2" fill="#4FD8EB">8× NVIDIA H100 · FRANCFORT</text>
-    <text x="22" y="52" font-family="'JetBrains Mono',monospace" font-size="20" font-weight="700" fill="#FFFFFF">dès 18 400 €/mois · 72 h</text>
+    <text x="22" y="30" font-family="'JetBrains Mono',monospace" font-size="13" letter-spacing="2" fill="#4FD8EB">AFFICHÉS SUR CHAQUE OFFRE</text>
+    <text x="22" y="52" font-family="'JetBrains Mono',monospace" font-size="20" font-weight="700" fill="#FFFFFF">prix · délai · SLA · lieu</text>
   </g>
 
   <text x="1120" y="574" text-anchor="end" font-family="'JetBrains Mono',monospace" font-size="15" letter-spacing="2" fill="#6B7679">datacentermarket.fr</text>

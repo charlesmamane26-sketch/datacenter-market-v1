@@ -6,8 +6,8 @@ import SiteHeader from "@/components/marketing/SiteHeader";
 
 /**
  * Page satellite SEO « GPU souverain France » (/gpu-as-a-service/gpu-souverain-france/).
- * Véracité : une seule configuration hébergée à Paris au catalogue (server/seed.ts,
- * « H100 Rapid Deploy », 8× H100, 24 h, SLA 99,99 %) ; aucune certification revendiquée.
+ * Véracité : aucune configuration, ville ni prix tiré de server/seed.ts, catalogue de
+ * démonstration fictif ; aucune certification revendiquée.
  * [À VALIDER] : disponibilité et conditions d'un hébergement 100 % France via l'appel au marché.
  */
 export default function GpuSouverainFrance() {
@@ -39,7 +39,7 @@ export default function GpuSouverainFrance() {
         <article className="space-y-12">
           <header className="space-y-4">
             <h1 className="text-4xl md:text-5xl font-bold tracking-tight">
-              GPU souverain : comparer les offres hébergées en France et en UE
+              GPU souverain en France et dans l'UE : comment comparer les offres
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
               Entraîner un modèle sur des données clients, affiner un LLM sur des documents
@@ -52,7 +52,7 @@ export default function GpuSouverainFrance() {
               Nous ne possédons ni n'exploitons de serveurs : nous mettons en concurrence des
               fournisseurs d'infrastructure européens pour trouver la configuration qui respecte
               vos contraintes de souveraineté. Toutes les offres de notre catalogue sont hébergées
-              dans l'Union européenne, dont une configuration à Paris.
+              dans l'Union européenne.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Cette page détaille ce qu'une résidence des données UE ou France garantit réellement
@@ -121,29 +121,27 @@ export default function GpuSouverainFrance() {
             <p className="text-muted-foreground leading-relaxed">
               Notre rôle est celui d'un intermédiaire. Vous décrivez votre besoin (type de charge
               de travail, nombre de GPU, budget, contraintes de localisation) ; notre moteur de
-              comparaison confronte le catalogue et vous propose jusqu'à trois offres de
-              fournisseurs partenaires. Commande et paiement se font en ligne, puis le fournisseur
+              comparaison confronte le GPU et le budget indiqués au catalogue et vous propose
+              jusqu'à trois offres de fournisseurs partenaires. Il ne filtre pas selon la
+              localisation : celle-ci est affichée sur chaque offre, et vos contraintes nous sont
+              transmises avec la demande. Commande et paiement se font en ligne, puis le fournisseur
               provisionne l'infrastructure, dont vous suivez le déploiement depuis votre tableau de
               bord.
             </p>
             <h3 className="text-xl font-semibold">Un catalogue hébergé dans l'Union européenne</h3>
             <p className="text-muted-foreground leading-relaxed">
-              Toutes les configurations de notre catalogue actuel sont situées dans l'UE :
-              Francfort, Paris, Amsterdam, Varsovie, Madrid, Dublin et Stockholm. Il s'agit
-              d'infrastructures dédiées (bare metal), en souscription mensuelle.
+              Toutes les configurations de notre catalogue sont situées dans l'UE. Il s'agit
+              d'infrastructures dédiées, en souscription mensuelle.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              À Paris : cluster dédié de 8 GPU NVIDIA H100 80 Go, mise à disposition en 24 h, SLA
-              de 99,99 %. Sur l'ensemble de la gamme H100 du catalogue (Francfort, Paris, Amsterdam
-              — clusters de 8 à 16 GPU, livrés en 24 h à 96 h, SLA de 99,9 % à 99,99 %), comptez de
-              2,9 à 3,8 €/GPU/h en équivalent horaire dérivé des prix mensuels, selon configuration
-              et engagement, hors frais d'installation — jamais des prix garantis. Le détail figure
-              dans notre{" "}
+              Chaque offre publiée affiche sa localisation, sa mensualité, son SLA et son délai
+              indicatif de mise en service. Pour comparer des configurations de tailles
+              différentes, voyez notre{" "}
               <Link
                 href="/gpu-as-a-service/prix-location-gpu/"
                 className="text-accent hover:underline"
               >
-                grille de prix de location GPU
+                méthode de comparaison des prix GPU
               </Link>
               .
             </p>
@@ -193,20 +191,20 @@ export default function GpuSouverainFrance() {
             </h2>
             <p className="text-muted-foreground leading-relaxed">
               La souveraineté ne se limite pas à la localisation : elle inclut la capacité à
-              changer de fournisseur. Les offres de notre catalogue sont des souscriptions
-              mensuelles sur infrastructure dédiée, ce qui limite l'engagement dans le temps par
-              rapport à des contrats pluriannuels.
+              changer de fournisseur. Les offres de notre catalogue sont facturées au mois ; faites
+              confirmer par le fournisseur la durée minimale et les conditions de résiliation avant
+              de vous engager.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Le bare metal dédié joue aussi en votre faveur : vous installez votre propre pile
-              logicielle (orchestrateur, conteneurs, frameworks) plutôt que des services managés
-              propriétaires (lock-in). Cela réduit le coût d'une migration, sans le supprimer —
-              documentez sauvegardes et exports dès le départ.
+              Une infrastructure dédiée joue en votre faveur : vous installez votre propre
+              pile logicielle (orchestrateur, conteneurs, frameworks) plutôt que des services
+              managés propriétaires (lock-in). Cela réduit le coût d'une migration, sans le
+              supprimer — documentez sauvegardes et exports dès le départ.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Prêt à comparer des offres hébergées en UE ? Décrivez votre workload : vous recevez
-              jusqu'à trois propositions de nos fournisseurs partenaires — meilleur rapport
-              qualité/prix, déploiement le plus rapide, prix le plus bas.
+              jusqu'à trois propositions de nos fournisseurs partenaires — meilleur compromis entre
+              prix et délai, déploiement le plus rapide, mensualité la plus basse.
             </p>
             <Button
               asChild
@@ -248,10 +246,9 @@ export default function GpuSouverainFrance() {
                   Puis-je héberger mes workloads IA uniquement en France ?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Notre catalogue comprend une configuration à Paris (cluster de 8 GPU NVIDIA H100,
-                  provisionné en 24 h). Pour un besoin 100 % France plus large, nous sollicitons
-                  nos fournisseurs partenaires via l'appel au marché ; la disponibilité est à
-                  confirmer au cas par cas.
+                  Oui, si une offre publiée est hébergée en France : chaque offre affiche sa
+                  localisation. À défaut, nous sollicitons nos fournisseurs partenaires via l'appel
+                  au marché ; la disponibilité est à confirmer au cas par cas.
                 </p>
               </div>
               <div className="space-y-2">
@@ -259,9 +256,9 @@ export default function GpuSouverainFrance() {
                   Combien coûte un cloud GPU hébergé en Europe ?
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Sur notre catalogue actuel, les équivalents horaires dérivés des prix mensuels
-                  vont d'environ 1,2 €/GPU/h (RTX 4090) à 3,8 €/GPU/h (H100), hors frais
-                  d'installation. Ce sont des ordres de grandeur constatés, pas des prix garantis.
+                  Le prix dépend de la gamme de GPU, de la taille du cluster, de l'engagement et du
+                  SLA. Chaque offre publiée affiche sa mensualité et ses éventuels frais
+                  d'installation.
                 </p>
               </div>
             </div>

@@ -151,12 +151,11 @@ export default function DatacenterColocationEn() {
               Colocation is not part of our standard catalogue, which currently focuses on
               dedicated GPU configurations. It is mobilised through the market call: describe your
               need (number of racks or power, density, location, compliance constraints) and we
-              consult partner datacenter operators — the same players that host the GPU offers on
-              our marketplace.
+              consult partner datacenter operators.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              You receive offers normalised on the criteria above, genuinely comparable —
-              availability and terms to be confirmed by each operator.
+              You receive the offers of the operators that respond, normalised on the criteria above
+              — availability and terms to be confirmed by each operator.
             </p>
             <Button
               asChild
@@ -169,8 +168,10 @@ export default function DatacenterColocationEn() {
               </Link>
             </Button>
             <p className="text-sm text-muted-foreground">
-              Tip: pick the "Other" workload type in the form and detail racks, kW and constraints
-              in the free-text field — the market call takes them into account.
+              Tip: the form is in French. Choose the "Autre" (other) workload type and the "Peu
+              importe" (any) GPU, set a budget and a duration, then detail racks, kW and constraints
+              in the free-text field — the market call takes them into account. Any options shown at
+              the end are GPU rental offers, not colocation.
             </p>
           </section>
         </article>

@@ -157,12 +157,11 @@ export default function ColocationDatacenter() {
               La colocation ne figure pas à notre catalogue standard, qui est aujourd'hui centré
               sur les configurations GPU dédiées. Elle se mobilise par l'appel au marché : décrivez
               votre besoin (nombre de baies ou puissance, densité, localisation, contraintes de
-              conformité) et nous consultons les opérateurs de datacenters partenaires — les mêmes
-              acteurs qui hébergent les offres GPU de notre place de marché.
+              conformité) et nous consultons les opérateurs de datacenters partenaires.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Vous recevez des offres normalisées sur les critères ci-dessus, comparables entre
-              elles — disponibilité et conditions à confirmer par chaque opérateur.
+              Vous recevez les offres des opérateurs qui répondent, normalisées sur les critères
+              ci-dessus — disponibilité et conditions à confirmer par chaque opérateur.
             </p>
             <Button
               asChild
@@ -175,8 +174,10 @@ export default function ColocationDatacenter() {
               </Link>
             </Button>
             <p className="text-sm text-muted-foreground">
-              Astuce : choisissez le type « Autre » dans le formulaire et précisez baies, kW et
-              contraintes dans le champ libre — l'appel au marché en tient compte.
+              Astuce : choisissez le type « Autre » et le GPU « Peu importe », indiquez budget et
+              durée, puis précisez baies, kW et contraintes dans le champ libre — l'appel au marché
+              en tient compte. Les options éventuellement affichées à l'issue du formulaire portent
+              sur la location de GPU, non sur la colocation.
             </p>
           </section>
         </article>

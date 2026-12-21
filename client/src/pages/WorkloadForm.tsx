@@ -5,11 +5,7 @@ import { Loader2 } from "lucide-react";
 import { fmtEUR } from "@/lib/format";
 import { saveWorkloadRecap } from "@/lib/workloadRecap";
 import { saveLeadClaim } from "@/lib/leadClaim";
-import {
-  JourneyStepper,
-  MarketChrome,
-  MarketOpenChip,
-} from "@/components/market";
+import { JourneyStepper, MarketChrome } from "@/components/market";
 import {
   CONSENT_POLICY_UPDATED_AT_FR,
   CONSENT_POLICY_VERSION,
@@ -52,6 +48,8 @@ const WORKLOAD_TYPES = [
 
 const GPU_OPTIONS = [
   { value: "h100", label: "NVIDIA H100" },
+  { value: "h200", label: "NVIDIA H200" },
+  { value: "b200", label: "NVIDIA B200" },
   { value: "a100", label: "NVIDIA A100" },
   { value: "rtx4090", label: "RTX 4090" },
   { value: "l40s", label: "L40S" },
@@ -62,7 +60,7 @@ const BUDGET_OPTIONS = [
   { value: "10000", label: "≤ 10 000 €" },
   { value: "25000", label: "≤ 25 000 €" },
   { value: "50000", label: "≤ 50 000 €" },
-  { value: "100000", label: "100 000 € +" },
+  { value: "100000", label: "≤ 100 000 €" },
 ];
 
 const DURATION_OPTIONS = [
@@ -84,7 +82,7 @@ const STEP_TITLES: Record<
   },
   requirements: {
     title: "Budget & durée",
-    sub: "Calibrez l'offre : enveloppe mensuelle et durée d'engagement.",
+    sub: "Indiquez votre enveloppe mensuelle et la durée d'engagement envisagée.",
     label: "ÉTAPE 2/4 — BUDGET & DURÉE",
     next: "SUIVANT : CONTRAINTES",
   },
@@ -96,7 +94,7 @@ const STEP_TITLES: Record<
   },
   contact: {
     title: "Vos coordonnées",
-    sub: "Où envoyer les options disponibles pour votre demande ?",
+    sub: "Comment vous recontacter au sujet de votre demande ?",
     label: "ÉTAPE 4/4 — CONTACT",
     next: "DERNIÈRE ÉTAPE",
   },
@@ -137,8 +135,7 @@ export default function WorkloadForm() {
   const [consent, setConsent] = useState(false);
 
   // "Aperçu du marché": matching pool derived client-side from the public catalogue.
-  const { data: catalogue, isError: catalogueError } =
-    trpc.offers.list.useQuery();
+  const { data: catalogue } = trpc.offers.list.useQuery();
 
   const steps: FormStep[] = [
     "workload",
@@ -178,7 +175,11 @@ export default function WorkloadForm() {
   const poolRange =
     poolPrices.length > 0
       ? `${fmtEUR(Math.min(...poolPrices))} — ${fmtEUR(Math.max(...poolPrices))}/MOIS HT`
-      : "AFFINEZ POUR VOIR LA FOURCHETTE";
+      : !catalogue
+        ? "—"
+        : catalogue.length === 0
+          ? "AUCUNE OFFRE PUBLIÉE ACTUELLEMENT"
+          : "AUCUNE OFFRE PUBLIÉE NE CORRESPOND";
 
   const labelOf = (
     options: { value: string; label: string }[],
@@ -283,7 +284,8 @@ export default function WorkloadForm() {
       <MarketChrome
         onBrandClick={() => setLocation("/")}
         center={<JourneyStepper current={1} />}
-        right={<MarketOpenChip bordered={false} />}
+        // Élément vide : il garde le fil d'étapes centré.
+        right={<span aria-hidden="true" />}
       />
 
       <div className="mx-auto max-w-[1240px] px-5 pb-16 pt-9 md:px-10">
@@ -623,7 +625,7 @@ export default function WorkloadForm() {
                       Envoi en cours…
                     </>
                   ) : (
-                    "Envoyer & obtenir mes offres →"
+                    "Envoyer ma demande →"
                   )}
                 </button>
               )}
@@ -665,9 +667,9 @@ export default function WorkloadForm() {
               </div>
               <div className="flex flex-col gap-[5px] border-t border-border/70 pt-3.5">
                 <span className="text-[22px] font-bold text-accent">
-                  {catalogueError ? "—" : matchingPool.length}{" "}
+                  {catalogue ? matchingPool.length : "—"}{" "}
                   <span className="text-[12px] font-medium text-muted-foreground">
-                    options du catalogue
+                    {catalogue && matchingPool.length < 2 ? "option" : "options"} du catalogue
                   </span>
                 </span>
                 <span className="text-[10.5px] tracking-[.08em] text-muted-foreground">

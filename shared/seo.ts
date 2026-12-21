@@ -96,7 +96,7 @@ export const SEO_ROUTES: RouteSeo[] = [
     canonicalPath: "/",
     title: "Comparez les offres GPU as a Service | DatacenterMarket",
     description:
-      "Comparez les configurations GPU as a Service du catalogue DatacenterMarket par prix, délai indicatif, SLA et localisation européenne.",
+      "Comparez jusqu'à trois offres GPU as a Service publiées : prix, délai indicatif, SLA et localisation européenne.",
     indexable: true,
     lang: "fr",
     hreflang: HOME_HREFLANG,
@@ -107,7 +107,7 @@ export const SEO_ROUTES: RouteSeo[] = [
     canonicalPath: "/en/",
     title: "Compare GPU-as-a-Service offers | DatacenterMarket",
     description:
-      "Compare DatacenterMarket's GPU-as-a-Service catalogue by price, indicative lead time, SLA and European location.",
+      "Compare up to three published GPU-as-a-Service offers by price, indicative lead time, SLA and European location.",
     indexable: true,
     lang: "en",
     hreflang: HOME_HREFLANG,
@@ -118,7 +118,7 @@ export const SEO_ROUTES: RouteSeo[] = [
     canonicalPath: "/gpu-as-a-service/",
     title: "GPU as a Service : comparer les offres du marché",
     description:
-      "Le comparateur GPU as a Service : configurations H100, A100, L40S et RTX 4090 du catalogue, avec prix, SLA, localisation et délai indicatif.",
+      "Comparateur d'offres GPU as a Service : prix, SLA, localisation, délai. Guide des gammes NVIDIA H100, H200, B200, A100, L40S et RTX 4090.",
     indexable: true,
     lang: "fr",
     hreflang: PILLAR_HREFLANG,
@@ -133,7 +133,7 @@ export const SEO_ROUTES: RouteSeo[] = [
     canonicalPath: "/en/gpu-as-a-service/",
     title: "GPU as a Service: compare offers across the market",
     description:
-      "Compare H100, A100, L40S and RTX 4090 catalogue configurations by price, SLA, European location and indicative lead time.",
+      "Comparing GPU-as-a-Service offers: price, SLA, location and lead time. Guide to the NVIDIA H100, H200, B200, A100, L40S and RTX 4090 ranges.",
     indexable: true,
     lang: "en",
     hreflang: PILLAR_HREFLANG,
@@ -146,9 +146,9 @@ export const SEO_ROUTES: RouteSeo[] = [
   {
     pattern: "/gpu-as-a-service/prix-location-gpu",
     canonicalPath: "/gpu-as-a-service/prix-location-gpu/",
-    title: "Prix GPU comparés : H100, A100, L40S en €/GPU/h",
+    title: "Comparer les prix GPU en €/GPU/h : méthode et facteurs",
     description:
-      "Prix indicatifs du catalogue GPU : H100 ≈ 2,9–3,8 €/GPU/h, A100, L40S et RTX 4090, avec les principaux facteurs de variation.",
+      "Comparer le prix de location d'un GPU (H100, A100, RTX 4090) : conversion en €/GPU/h, frais d'installation et facteurs de variation.",
     indexable: true,
     lang: "fr",
     hreflang: PRICING_HREFLANG,
@@ -161,9 +161,9 @@ export const SEO_ROUTES: RouteSeo[] = [
   {
     pattern: "/en/gpu-as-a-service/gpu-rental-pricing",
     canonicalPath: "/en/gpu-as-a-service/gpu-rental-pricing/",
-    title: "GPU prices compared: H100, A100, L40S in €/GPU/h",
+    title: "GPU rental prices: how to compare offers in €/GPU/h",
     description:
-      "Indicative catalogue GPU rental prices: H100 ≈ €2.9–3.8/GPU/h, plus A100, L40S and RTX 4090, with the main cost drivers.",
+      "How to compare GPU rental prices (H100, A100, RTX 4090): conversion to €/GPU/h, setup fees and the main cost drivers.",
     indexable: true,
     lang: "en",
     hreflang: PRICING_HREFLANG,
@@ -178,7 +178,7 @@ export const SEO_ROUTES: RouteSeo[] = [
     canonicalPath: "/gpu-as-a-service/location-gpu/",
     title: "Location GPU : capacité dédiée comparée sur le marché",
     description:
-      "Louer des GPU dédiés (H100, A100, L40S) à l'engagement mensuel : coût prévisible, performances constantes, RGPD. Offres du marché comparées en un appel.",
+      "Louer des GPU dédiés, facturés au mois : coût prévisible, performances constantes, RGPD. Offres du marché comparées en un appel.",
     indexable: true,
     lang: "fr",
     hreflang: RENTAL_HREFLANG,
@@ -193,7 +193,7 @@ export const SEO_ROUTES: RouteSeo[] = [
     canonicalPath: "/en/gpu-as-a-service/gpu-rental/",
     title: "GPU rental: dedicated capacity compared on the market",
     description:
-      "Rent dedicated GPUs (H100, A100, L40S) on a monthly commitment: predictable cost, constant performance, GDPR. Market offers compared in one call.",
+      "Rent dedicated GPUs on a monthly commitment: predictable cost, constant performance, GDPR. Market offers compared in one call.",
     indexable: true,
     lang: "en",
     hreflang: RENTAL_HREFLANG,
@@ -208,7 +208,7 @@ export const SEO_ROUTES: RouteSeo[] = [
     canonicalPath: "/colocation-datacenter/",
     title: "Colocation datacenter : comparer les offres du marché",
     description:
-      "Location de capacité datacenter — baies, kW, salles privatives : DatacenterMarket centralise les offres de colocation des opérateurs européens. RGPD.",
+      "Location de capacité datacenter (baies, kW, salles privatives) : critères pour comparer les offres de colocation et formulaire pour décrire votre besoin.",
     indexable: true,
     lang: "fr",
     hreflang: COLOCATION_HREFLANG,
@@ -234,9 +234,9 @@ export const SEO_ROUTES: RouteSeo[] = [
   {
     pattern: "/gpu-as-a-service/gpu-souverain-france",
     canonicalPath: "/gpu-as-a-service/gpu-souverain-france/",
-    title: "GPU souverain : comparer les offres UE et France",
+    title: "GPU souverain France et UE : comment comparer les offres",
     description:
-      "Comparez les localisations UE du catalogue GPU, dont Paris, et identifiez les exigences à confirmer pour un hébergement 100 % France.",
+      "GPU souverain : ce que garantit une résidence des données en UE ou en France, et les critères à vérifier auprès d'un fournisseur avant de s'engager.",
     indexable: true,
     lang: "fr",
     hreflang: SOVEREIGN_HREFLANG,
@@ -249,9 +249,9 @@ export const SEO_ROUTES: RouteSeo[] = [
   {
     pattern: "/en/gpu-as-a-service/sovereign-gpu-europe",
     canonicalPath: "/en/gpu-as-a-service/sovereign-gpu-europe/",
-    title: "Sovereign GPU: compare EU-hosted offers",
+    title: "Sovereign GPU in Europe: how to compare offers",
     description:
-      "Compare EU catalogue locations, including Paris, and identify the requirements that still need confirmation for 100% France hosting.",
+      "Sovereign GPU: what EU or France data residency guarantees, and the criteria to check with a provider before you commit.",
     indexable: true,
     lang: "en",
     hreflang: SOVEREIGN_HREFLANG,
@@ -412,7 +412,7 @@ export function organizationJsonLd(base: string): object {
     url: absoluteUrl(base, "/"),
     logo: absoluteUrl(base, "/favicon.svg"),
     description:
-      "La plateforme de comparaison des configurations GPU as a Service actuellement référencées dans un catalogue européen normalisé.",
+      "La plateforme de comparaison d'offres GPU as a Service, présentées dans un format commun : prix mensuel, délai indicatif, SLA et localisation.",
     // Marchés visés — signal géographique pour la France et l'UE.
     areaServed: ["FR", "BE", "LU", "CH", "EU"],
     // Profils officiels rattachés (désambiguïsation d'entité).
